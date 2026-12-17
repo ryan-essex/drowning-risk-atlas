@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Drowning Risk Atlas</title>
+<meta name="claude:search" content="Interactive map of estimated drowning risk and the local environment for regions and districts in many countries. Pick a country, colour the map by risk level, estimated rate or a measure such as water cover, heat or rurality, and open a profile for any place. Includes a plain-language guide to the estimates, their limits and data sources. A choropleth atlas in deep teal, similar in kind to a disease atlas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="#map">Drowning Risk Atlas</a><span class="draft">Working draft</span>
+  <nav aria-label="Pages"><a href="#map" data-p="map">Map</a><a href="#how" data-p="how">How to read this</a><a href="#about" data-p="about">About</a></nav>
+</header>
+
+<main id="map-page">
+  <section class="stage" aria-label="Map">
+    <div class="controls">
+      <div class="ctl"><label for="country">Country</label><select id="country"><option value="world">All countries</option></select></div>
+      <div class="ctl finder"><label for="find">Find a place</label><input id="find" type="search" autocomplete="off" placeholder="District or region" role="combobox" aria-expanded="false" aria-controls="hits"><ul id="hits" role="listbox" hidden></ul></div>
+      <div class="ctl wide"><label for="measure">Colour the map by</label><select id="measure"></select></div>
+      <div class="ctl wide"><span id="cmp-l">Compare</span><div class="seg" role="group" aria-labelledby="cmp-l"><button id="m-within" aria-pressed="true">Within the country</button><button id="m-across" aria-pressed="false">Across countries</button></div></div>
+    </div>
+    <div class="canvas">
+      <div id="map" aria-label="Map of estimated drowning risk. The table view lists the same values."></div>
+      <div class="float"><div class="seg" role="group" aria-label="Areas"><button id="l-1" aria-pressed="false">Regions</button><button id="l-2" aria-pressed="true">Districts</button></div><div class="seg" role="group" aria-label="View"><button id="v-map" aria-pressed="true">Map</button><button id="v-table" aria-pressed="false">Table</button></div></div>
+      <div id="wait"><span role="status">Loading the map…</span></div>
+      <div id="table-view" hidden></div>
+    </div>
+    <div id="legend"></div>
+  </section>
+  <aside id="panel" aria-live="polite"><h1>Drowning Risk Atlas</h1><p class="where">Estimated drowning risk and the environment around it, for regions and districts in <span data-m="n_countries">23</span> countries.</p></aside>
+</main>
+
+<main id="how-page" class="text" hidden>
+  <div class="hero"><h1>How to read this atlas</h1><p>The atlas shows where the surroundings are linked with higher or lower drowning risk. The levels and rates are estimates from a model. They are not counts of people who drowned.</p></div>
+  <section class="band"><h2>Two ways to compare places</h2>
+    <div class="two">
+      <div><h3>Within the country</h3><p>Each place gets a level from 1 to 5, set against the average for its own country. Use this view to ask which parts of a country look most exposed. A level 5 in Australia and a level 5 in Uganda do not mean the same thing, because the two countries have different averages.</p></div>
+      <div><h3>Across countries</h3><p>Each place gets an estimated number of drowning deaths per 100,000 people a year. Most of the difference between countries comes from national rates published by the Global Burden of Disease study. Those rates reflect poverty, health care, swimming ability and much else, so this view is about more than the environment.</p></div>
+    </div></section>
+  <section class="band f"><h2>The five levels</h2>
+    <div class="lvls" id="lvls"></div>
+    <p style="margin-top:16px">Level 1 does not mean a place is safe. People drown in every kind of place shown here.</p></section>
+  <section class="band"><h2>What goes into the estimate</h2>
+    <div class="three">
+      <div><h3>Hot days</h3><p>Days a year when the temperature reaches 30 °C or more. In hotter places people may go into the water more often.</p></div>
+      <div><h3>Buildings near water</h3><p>The share of built-up land within 500 metres of mapped water. This shows how closely homes, roads and workplaces sit beside it.</p></div>
+      <div><h3>Rural population</h3><p>The share of people living in rural areas. Rural places tend to have higher drowning rates. Distance from help, work on or near water and fewer services may all play a part, and the model cannot separate them.</p></div>
+    </div>
+    <p style="margin-top:8px">The model learned how these three measures relate to drowning rates in <span data-m="train_regions">491</span> regions of <span data-m="train_countries">16</span> other countries, then applied that pattern here. Everything else in a place's profile, such as rainfall or flood zones, is there for context and does not change the level.</p></section>
+  <section class="band f"><h2>How far to trust it</h2>
+    <div class="three">
+      <div><span class="big" data-m="score">0.53</span><p>How well the model ranked regions in a country it had never seen. A score of 1 is a perfect ranking and 0 is no better than chance. In any one new country the score could be anywhere from <span data-m="score_lo">0.24</span> to <span data-m="score_hi">0.73</span>.</p></div>
+      <div><span class="big">25%</span><p>The share of drowning deaths reached, on average, by focusing on the highest-ranked regions that cover 20% of people. Choosing regions at random would reach 20%.</p></div>
+      <div><span class="big" data-m="pct_unsure">23%</span><p>The share of districts marked “less certain”. Their mix of heat, water and rural population is unlike most of the places the model learned from. On the map they have diagonal lines.</p></div>
+    </div></section>
+  <section class="band"><h2>What it cannot tell you</h2>
+    <div class="two">
+      <ul class="plain">
+        <li>Whether people there can swim, how closely children are supervised, or how quickly help arrives. None of these is measured directly.</li>
+        <li>Whether there are fences, lifeguards, safe crossings, life jackets or warning systems.</li>
+        <li>Differences in wealth between districts of the same country.</li>
+        <li>Where small ponds, ditches, wells and tanks are. Satellites miss many of them. This matters most in places like Bangladesh, where many children drown close to home.</li>
+      </ul>
+      <ul class="plain">
+        <li>The added risk from living on a coast. The model has no separate measure of the sea.</li>
+        <li>The risk on a given day, or whether risk is rising or falling. The estimates describe <span data-m="years">2016 to 2020</span>.</li>
+        <li>What causes drowning in a place. The links are between whole regions, not individual people.</li>
+        <li>The risk at a particular beach, river or village. Each value is an average for a whole district.</li>
+      </ul>
+    </div></section>
+  <section class="band f"><h2>Using it well</h2>
+    <div class="two">
+      <div><h3>It can help you</h3><ul class="plain"><li>decide where to look first when there are no local drowning data</li><li>see what kinds of water, weather and settlement a place has</li><li>start a conversation with people who know the area</li></ul></div>
+      <div><h3>Check with local information before you</h3><ul class="plain"><li>choose or rule out places for funding</li><li>compare two districts whose levels are only one step apart</li><li>act on a place marked “less certain”</li></ul></div>
+    </div></section>
+  <section class="band"><h2>Where the data come from</h2>
+    <div class="scroll"><table class="stack"><thead><tr><th>What</th><th>Source</th><th>Notes</th></tr></thead><tbody id="sources"></tbody></table></div>
+    <p style="margin-top:18px">Rainfall looks far too high in parts of the Andes, mainly in Colombia and Ecuador. Weather records of this kind often overestimate rain in steep mountains. Mountain districts in Colombia, Ecuador, Peru and Bolivia, and anywhere above 6,000 mm a year, carry a warning. Rainfall is not used in the risk level.</p>
+    <p>Boundaries and names follow the FAO dataset. They do not express an opinion on the legal status of any territory or border.</p></section>
+</main>
+
+<main id="about-page" class="text" hidden>
+  <div class="hero"><h1>About the atlas</h1><p>Many countries know roughly how many people drown each year but not where. The atlas uses satellite and population data to estimate which districts are likely to have higher risk, and describes the water, weather and settlement in each one.</p></div>
+  <section class="band"><h2>Who made it and why</h2>
+    <div class="two">
+      <div><p>The atlas comes from research on drowning and the environment at The George Institute for Global Health and UNSW Sydney.</p><p>It is written for researchers, governments and organisations deciding where to look first. It is meant to be used alongside local knowledge and local data.</p></div>
+      <div><p>This is a working draft, shared for comment. Values, wording and design may change.</p><p>The methods are set out in a series of research papers. Links will be added here as they are published.</p></div>
+    </div></section>
+  <section class="band f"><h2>What is covered</h2>
+    <div class="three"><div><span class="big" data-m="n_countries">23</span><p>countries, chosen for a mix of drowning rates, climates and landscapes. More can be added.</p></div><div><span class="big" data-m="n_regions">391</span><p>regions, such as states, provinces or divisions.</p></div><div><span class="big" data-m="n_districts">8,576</span><p>districts with at least 1,000 people, such as local government areas or municipalities.</p></div></div>
+    <p id="clist"></p></section>
+  <section class="band"><h2>Credits</h2><p>Drowning rates are derived from the Global Burden of Disease Study 2023. Source: Institute for Health Metrics and Evaluation. Used with permission. All rights reserved. The institute has not reviewed or endorsed this atlas. The other data sources are listed under <a href="#how">How to read this</a>.</p></section>
+</main>
+
+<footer id="foot" hidden><p>Estimates from a model, for <span data-m="years">2016 to 2020</span>. Check with local information before acting on them. <a href="#how">How to read this</a></p></footer>
+
+<script src="lib/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
