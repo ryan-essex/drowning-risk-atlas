@@ -5,6 +5,9 @@ gha,1-1324,Eastern,
 gha,1-1325,Greater Accra,
 gha,1-1327,Upper East,
 gha,1-1328,Upper West,
+mwi,1-1434,Central Region,
+mwi,1-1435,Northern Region,
+mwi,1-1436,Southern Region,
 moz,1-1484,Cabo Delgado,
 moz,1-1485,Cidade De Maputo,
 moz,1-1486,Gaza,
@@ -16,6 +19,21 @@ moz,1-1491,Niassa,
 moz,1-1492,Sofala,
 moz,1-1493,Tete,
 moz,1-1494,Zambézia,
+sen,1-1565,Dakar,
+sen,1-1566,Diourbel,
+sen,1-1567,Fatick,
+sen,1-1568,Kaffrine,
+sen,1-1569,Kaolack,
+sen,1-1570,Kolda,
+sen,1-1571,Kédougou,
+sen,1-1572,Louga,
+sen,1-1573,Matam,
+sen,1-1574,Saint Louis,
+sen,1-1575,Saint-Louis,
+sen,1-1576,Sédhiou,
+sen,1-1577,Tambacounda,
+sen,1-1578,Thiès,
+sen,1-1579,Ziguinchor,
 uga,1-1675,Central,
 uga,1-1676,Eastern,
 uga,1-1677,Northern,
@@ -51,6 +69,16 @@ tza,1-1706,Singida,
 tza,1-1707,Songwe,
 tza,1-1708,Tabora,
 tza,1-1709,Tanga,
+zmb,1-1711,Central,
+zmb,1-1712,Copperbelt,
+zmb,1-1713,Eastern,
+zmb,1-1714,Luapula,
+zmb,1-1715,Lusaka,
+zmb,1-1716,Muchiga,
+zmb,1-1717,North-Western,
+zmb,1-1718,Northern,
+zmb,1-1719,Southern,
+zmb,1-1720,Western,
 arg,1-1748,Buenos Aires,
 arg,1-1749,Catamarca,
 arg,1-1750,Chaco,
@@ -97,6 +125,22 @@ can,1-1886,Prince Edward Island / Île-Du-Prince-Édouard,
 can,1-1887,Quebec / Québec,
 can,1-1888,Saskatchewan,
 can,1-1890,Yukon,
+chl,1-1897,Región De Antofagasta,
+chl,1-1898,Región De Arica Y Parinacota,
+chl,1-1899,Región De Atacama,
+chl,1-1900,Región De Aysén Del Gral. Ibañez Del Campo,
+chl,1-1901,Región De Coquimbo,
+chl,1-1902,Región De La Araucanía,
+chl,1-1903,Región De Los Lagos,
+chl,1-1904,Región De Los Ríos,
+chl,1-1905,Región De Magallanes Y Antártica Chilena,
+chl,1-1906,Región De Tarapacá,
+chl,1-1907,Región De Valparaíso,
+chl,1-1908,Región De Ñuble,
+chl,1-1909,Región Del Bío-Bío,
+chl,1-1910,Región Del Libertador Bernardo O'Higgins,
+chl,1-1911,Región Del Maule,
+chl,1-1912,Región Metropolitana De Santiago,
 col,1-1913,Amazonas,
 col,1-1914,Antioquia,
 col,1-1915,Arauca,
@@ -125,6 +169,22 @@ col,1-1942,Tolima,
 col,1-1943,Valle Del Cauca,
 col,1-1944,Vaupes,
 col,1-1945,Vichada,
+cub,1-1953,Artemisa,
+cub,1-1954,Camagüey,
+cub,1-1955,Ciego De Ávila,
+cub,1-1956,Cienfuegos,
+cub,1-1957,Granma,
+cub,1-1958,Guantánamo,
+cub,1-1959,Holguín,
+cub,1-1960,Isla De La Juventud,
+cub,1-1961,La Habana,
+cub,1-1962,Las Tunas,
+cub,1-1963,Matanzas,
+cub,1-1964,Mayabeque,
+cub,1-1965,Pinar Del Río,
+cub,1-1966,Sancti Spíritus,
+cub,1-1967,Santiago De Cuba,
+cub,1-1968,Villa Clara,
 ecu,1-1989,Azuay,
 ecu,1-1990,Bolivar,
 ecu,1-1991,Canar,
@@ -189,6 +249,36 @@ hnd,1-2095,Olancho,
 hnd,1-2096,Santa Barbara,
 hnd,1-2097,Valle,
 hnd,1-2098,Yoro,
+nic,1-2152,Boaco,
+nic,1-2153,Carazo,
+nic,1-2154,Chinandega,
+nic,1-2155,Chontales,
+nic,1-2156,Estelí,
+nic,1-2157,Granada,
+nic,1-2158,Jinotega,
+nic,1-2159,León,
+nic,1-2160,Madriz,
+nic,1-2161,Managua,
+nic,1-2162,Masaya,
+nic,1-2163,Matagalpa,
+nic,1-2164,Nueva Segovia,
+nic,1-2165,Región Autónoma Atlántico Norte,
+nic,1-2166,Región Autónoma Atlántico Sur,
+nic,1-2167,Rivas,
+nic,1-2168,Río San Juan,
+pan,1-2169,Bocas Del Toro,
+pan,1-2170,Chiriquí,
+pan,1-2171,Coclé,
+pan,1-2172,Colón,
+pan,1-2173,Darién,
+pan,1-2174,Emberá,
+pan,1-2175,Herrera,
+pan,1-2176,Kuna Yala,
+pan,1-2177,Los Santos,
+pan,1-2178,Ngöbe Buglé,
+pan,1-2179,Panamá,
+pan,1-2180,Panamá Oeste,
+pan,1-2181,Veraguas,
 pry,1-2182,Alto Paraguay,
 pry,1-2183,Alto Paraná,
 pry,1-2184,Amambay,
@@ -232,6 +322,50 @@ per,1-2221,San Martin,
 per,1-2222,Tacna,
 per,1-2223,Tumbes,
 per,1-2224,Ucayali,
+ury,1-2354,Artigas,
+ury,1-2355,Canelones,
+ury,1-2356,Cerro Largo,
+ury,1-2357,Colonia,
+ury,1-2358,Durazno,
+ury,1-2359,Flores,
+ury,1-2360,Florida,
+ury,1-2361,Lavalleja,
+ury,1-2362,Maldonado,
+ury,1-2363,Montevideo,
+ury,1-2364,Paysandú,
+ury,1-2365,Rivera,
+ury,1-2366,Rocha,
+ury,1-2367,Río Negro,
+ury,1-2368,Salto,
+ury,1-2369,San José,
+ury,1-2370,Soriano,
+ury,1-2371,Tacuarembó,
+ury,1-2372,Treinta Y Tres,
+ven,1-2373,Amazonas,
+ven,1-2374,Anzoategui,
+ven,1-2375,Apure,
+ven,1-2376,Aragua,
+ven,1-2377,Barinas,
+ven,1-2378,Bolivar,
+ven,1-2379,Carabobo,
+ven,1-2380,Cojedes,
+ven,1-2381,Delta Amacuro,
+ven,1-2382,Distrito Capital,
+ven,1-2383,Falcon,
+ven,1-2384,Federal Dependencies,
+ven,1-2385,Guarico,
+ven,1-2386,La Guaira,
+ven,1-2387,Lara,
+ven,1-2388,Merida,
+ven,1-2389,Miranda,
+ven,1-2390,Monagas,
+ven,1-2391,Nueva Esparta,
+ven,1-2392,Portuguesa,
+ven,1-2393,Sucre,
+ven,1-2394,Tachira,
+ven,1-2395,Trujillo,
+ven,1-2396,Yaracuy,
+ven,1-2397,Zulia,
 bgd,1-2472,Barisal,
 bgd,1-2473,Chittagong,
 bgd,1-2474,Dhaka,
@@ -265,6 +399,13 @@ khm,1-2525,Stung Treng,
 khm,1-2526,Svay Rieng,
 khm,1-2527,Takeo,
 khm,1-2528,Tboung Khmum,
+npl,1-2887,Bagmati,
+npl,1-2888,Gandaki,
+npl,1-2889,Karnali,
+npl,1-2890,Koshi,
+npl,1-2891,Lumbini,
+npl,1-2892,Madhesh,
+npl,1-2893,Sudurpaschim,
 lka,1-2978,Central,
 lka,1-2979,Eastern,
 lka,1-2980,North Central,
@@ -274,6 +415,83 @@ lka,1-2983,Sabaragamuwa,
 lka,1-2984,Southern,
 lka,1-2985,Uva,
 lka,1-2986,Western,
+tha,1-3007,Amnat Charoen,
+tha,1-3008,Ang Thong,
+tha,1-3009,Bangkok,
+tha,1-3010,Bueng Kan,
+tha,1-3011,Buri Ram,
+tha,1-3012,Chachoengsao,
+tha,1-3013,Chai Nat,
+tha,1-3014,Chaiyaphum,
+tha,1-3015,Chanthaburi,
+tha,1-3016,Chiang Mai,
+tha,1-3017,Chiang Rai,
+tha,1-3018,Chon Buri,
+tha,1-3019,Chumphon,
+tha,1-3020,Kalasin,
+tha,1-3021,Kamphaeng Phet,
+tha,1-3022,Kanchanaburi,
+tha,1-3023,Khon Kaen,
+tha,1-3024,Krabi,
+tha,1-3025,Lampang,
+tha,1-3026,Lamphun,
+tha,1-3027,Loei,
+tha,1-3028,Lop Buri,
+tha,1-3029,Mae Hong Son,
+tha,1-3030,Maha Sarakham,
+tha,1-3031,Mukdahan,
+tha,1-3032,Nakhon Nayok,
+tha,1-3033,Nakhon Pathom,
+tha,1-3034,Nakhon Phanom,
+tha,1-3035,Nakhon Ratchasima,
+tha,1-3036,Nakhon Sawan,
+tha,1-3037,Nakhon Si Thammarat,
+tha,1-3038,Nan,
+tha,1-3039,Narathiwat,
+tha,1-3040,Nong Bua Lam Phu,
+tha,1-3041,Nong Khai,
+tha,1-3042,Nonthaburi,
+tha,1-3043,Pathum Thani,
+tha,1-3044,Pattani,
+tha,1-3045,Phangnga,
+tha,1-3046,Phatthalung,
+tha,1-3047,Phayao,
+tha,1-3048,Phetchabun,
+tha,1-3049,Phetchaburi,
+tha,1-3050,Phichit,
+tha,1-3051,Phitsanulok,
+tha,1-3052,Phra Nakhon Si Ayutthaya,
+tha,1-3053,Phrae,
+tha,1-3054,Phuket,
+tha,1-3055,Prachin Buri,
+tha,1-3056,Prachuap Khiri Khan,
+tha,1-3057,Ranong,
+tha,1-3058,Ratchaburi,
+tha,1-3059,Rayong,
+tha,1-3060,Roi Et,
+tha,1-3061,Sa Kaeo,
+tha,1-3062,Sakon Nakhon,
+tha,1-3063,Samut Prakan,
+tha,1-3064,Samut Sakhon,
+tha,1-3065,Samut Songkhram,
+tha,1-3066,Saraburi,
+tha,1-3067,Satun,
+tha,1-3068,Si Sa Ket,
+tha,1-3069,Sing Buri,
+tha,1-3070,Songkhla,
+tha,1-3071,Sukhothai,
+tha,1-3072,Suphan Buri,
+tha,1-3073,Surat Thani,
+tha,1-3074,Surin,
+tha,1-3075,Tak,
+tha,1-3076,Trang,
+tha,1-3077,Trat,
+tha,1-3078,Ubon Ratchathani,
+tha,1-3079,Udon Thani,
+tha,1-3080,Uthai Thani,
+tha,1-3081,Uttaradit,
+tha,1-3082,Yala,
+tha,1-3083,Yasothon,
 vnm,1-3218,Cao Bằng,
 vnm,1-3222,Điện Biên,
 vnm,1-3228,Hà Nội,
@@ -292,6 +510,32 @@ grc,1-3476,Kritis,
 grc,1-3477,Makedonias Thrakis,
 grc,1-3478,Peloponnisoy Dytikis Elladas kai Ionioy Nison,
 grc,1-3479,Thessalias Stereas Elladas,
+irl,1-3522,Carlow,
+irl,1-3523,Cavan,
+irl,1-3524,Clare,
+irl,1-3525,Cork,
+irl,1-3526,Donegal,
+irl,1-3527,Dublin,
+irl,1-3528,Galway,
+irl,1-3529,Kerry,
+irl,1-3530,Kildare,
+irl,1-3531,Kilkenny,
+irl,1-3532,Laois,
+irl,1-3533,Leitrim,
+irl,1-3534,Limerick,
+irl,1-3535,Longford,
+irl,1-3536,Louth,
+irl,1-3537,Mayo,
+irl,1-3538,Meath,
+irl,1-3539,Monaghan,
+irl,1-3540,Offaly,
+irl,1-3541,Roscommon,
+irl,1-3542,Sligo,
+irl,1-3543,Tipperary,
+irl,1-3544,Waterford,
+irl,1-3545,Westmeath,
+irl,1-3546,Wexford,
+irl,1-3547,Wicklow,
 ltu,1-3620,Alytaus apskr.,
 ltu,1-3621,Kauno apskr.,
 ltu,1-3622,Klaipėdos apskr.,
@@ -302,6 +546,50 @@ ltu,1-3626,Telšių apskr.,
 ltu,1-3627,Utenos apskr.,
 ltu,1-3628,Vilniaus apskr.,
 ltu,1-3629,Šiaulių apskr.,
+prt,1-3712,Aveiro,
+prt,1-3713,Beja,
+prt,1-3714,Braga,
+prt,1-3715,Bragança,
+prt,1-3716,Castelo Branco,
+prt,1-3717,Coimbra,
+prt,1-3718,Faro,
+prt,1-3719,Guarda,
+prt,1-3720,Ilha Terceira,
+prt,1-3721,Ilha da Graciosa,
+prt,1-3722,Ilha da Madeira (Madeira),
+prt,1-3723,Ilha de Porto Santo (Madeira),
+prt,1-3724,Ilha de São Jorge,
+prt,1-3725,Ilha do Faial,
+prt,1-3726,Ilha do Pico,
+prt,1-3727,Leiria,
+prt,1-3728,Lisboa,
+prt,1-3729,Portalegre,
+prt,1-3730,Porto,
+prt,1-3731,Santarém,
+prt,1-3732,Setúbal,
+prt,1-3733,Viana do Castelo,
+prt,1-3734,Vila Real,
+prt,1-3735,Viseu,
+prt,1-3736,Évora,
+esp,1-3880,Andalucía,
+esp,1-3881,Aragón,
+esp,1-3882,Canarias,
+esp,1-3883,Cantabria,
+esp,1-3884,Castilla y León,
+esp,1-3885,Castilla-La Mancha,
+esp,1-3886,Cataluña,
+esp,1-3887,Ceuta,
+esp,1-3888,Comunidad Foral de Navarra,
+esp,1-3889,Comunidad de Madrid,
+esp,1-3890,Comunitat Valenciana,
+esp,1-3891,Extremadura,
+esp,1-3892,Galicia,
+esp,1-3893,Illes Balears,
+esp,1-3894,La Rioja,
+esp,1-3895,Melilla,
+esp,1-3896,País Vasco,
+esp,1-3897,Principado de Asturias,
+esp,1-3898,Región de Murcia,
 gbr,1-3973,England,
 gbr,1-3974,Northern Ireland,
 gbr,1-3975,Scotland,
@@ -314,6 +602,10 @@ aus,1-3985,South Australia,
 aus,1-3986,Tasmania,
 aus,1-3987,Victoria,
 aus,1-3988,Western Australia,
+fji,1-3993,Central Division,
+fji,1-3994,Eastern Division,
+fji,1-3995,Northern Division,
+fji,1-3996,Western Division,
 nzl,1-4012,Auckland Region,
 nzl,1-4013,Bay of Plenty Region,
 nzl,1-4014,Canterbury Region,
@@ -352,6 +644,24 @@ png,1-4050,West New Britain Province,
 png,1-4051,West Sepik (Sandaun) Province,
 png,1-4052,Western Highlands Province,
 png,1-4053,Western Province,
+slb,1-4066,Central,
+slb,1-4067,Choiseul,
+slb,1-4068,Guadalcanal,
+slb,1-4069,Honiara,
+slb,1-4070,Isabel,
+slb,1-4071,Makira-Ulawa,
+slb,1-4072,Malaita,
+slb,1-4073,Rennell-Bell,
+slb,1-4074,Temotu,
+slb,1-4075,Western,
+vut,1-4099,Malampa - Rural,
+vut,1-4100,Penama - Rural,
+vut,1-4101,Sanma - Rural,
+vut,1-4102,Sanma - Urban,
+vut,1-4103,Shefa - Rural,
+vut,1-4104,Shefa - Urban,
+vut,1-4105,Tafea - Rural,
+vut,1-4106,Torba - Rural,
 col,1-4154,"Bogota, D.C.",
 col,1-4155,Cundinamarca,
 col,1-4156,Meta,
@@ -367,6 +677,26 @@ gha,1-4176,Savannah,
 gha,1-4177,Northern,
 gha,1-4178,Oti,
 gha,1-4179,Volta,
+mmr,1-4180,Kachin,
+mmr,1-4181,Kayah,
+mmr,1-4182,Kayin,
+mmr,1-4183,Chin,
+mmr,1-4184,Sagaing,
+mmr,1-4185,Tanintharyi,
+mmr,1-4186,Bago (East),
+mmr,1-4187,Bago (West),
+mmr,1-4188,Magway,
+mmr,1-4189,Mandalay,
+mmr,1-4190,Mon,
+mmr,1-4191,Rakhine,
+mmr,1-4192,Yangon,
+mmr,1-4193,Shan (South),
+mmr,1-4194,Shan (North),
+mmr,1-4195,Shan (East),
+mmr,1-4196,Ayeyarwady,
+mmr,1-4197,Nay Pyi Taw,
+prt,1-4198,Ilha das Flores,
+prt,1-4201,Ilha de São Miguel,
 vnm,1-4210,An Giang,
 vnm,1-4211,Bắc Ninh,
 vnm,1-4212,Cà Mau,
@@ -574,6 +904,34 @@ gha,2-103446,Wassa Amenfi Central,Western
 gha,2-103447,Wassa Amenfi East,Western
 gha,2-103448,Wassa Amenfi West,Western
 gha,2-103449,Wassa East,Western
+mwi,2-104077,Dedza,Central Region
+mwi,2-104078,Dowa,Central Region
+mwi,2-104079,Kasungu,Central Region
+mwi,2-104080,Lilongwe,Central Region
+mwi,2-104081,Mchinji,Central Region
+mwi,2-104082,Nkhotakota,Central Region
+mwi,2-104083,Ntcheu,Central Region
+mwi,2-104084,Ntchisi,Central Region
+mwi,2-104085,Salima,Central Region
+mwi,2-104086,Chitipa,Northern Region
+mwi,2-104087,Karonga,Northern Region
+mwi,2-104088,Likoma,Northern Region
+mwi,2-104089,Mzimba,Northern Region
+mwi,2-104090,Nkhata Bay,Northern Region
+mwi,2-104091,Rumphi,Northern Region
+mwi,2-104092,Balaka,Southern Region
+mwi,2-104093,Blantyre,Southern Region
+mwi,2-104094,Chikwawa,Southern Region
+mwi,2-104095,Chiradzulu,Southern Region
+mwi,2-104096,Machinga,Southern Region
+mwi,2-104097,Mangochi,Southern Region
+mwi,2-104098,Mulanje,Southern Region
+mwi,2-104099,Mwanza,Southern Region
+mwi,2-104100,Neno,Southern Region
+mwi,2-104101,Nsanje,Southern Region
+mwi,2-104102,Phalombe,Southern Region
+mwi,2-104103,Thyolo,Southern Region
+mwi,2-104104,Zomba,Southern Region
 moz,2-104305,Ancuabe,Cabo Delgado
 moz,2-104306,Balama,Cabo Delgado
 moz,2-104307,Chiúre,Cabo Delgado
@@ -726,6 +1084,52 @@ moz,2-104455,Namacurra,Zambézia
 moz,2-104456,Namarrói,Zambézia
 moz,2-104458,Pebane,Zambézia
 moz,2-104459,Cidade De Quelimane,Zambézia
+sen,2-105466,Dakar,Dakar
+sen,2-105467,Guédiawaye,Dakar
+sen,2-105468,Keur Massar,Dakar
+sen,2-105469,Pikine,Dakar
+sen,2-105470,Rufisque,Dakar
+sen,2-105471,Bambey,Diourbel
+sen,2-105472,Diourbel,Diourbel
+sen,2-105473,Mbacké,Diourbel
+sen,2-105474,Fatick,Fatick
+sen,2-105475,Foundiougne,Fatick
+sen,2-105476,Gossas,Fatick
+sen,2-105477,Birkilane,Kaffrine
+sen,2-105478,Kaffrine,Kaffrine
+sen,2-105479,Koungheul,Kaffrine
+sen,2-105480,Malem Hodar,Kaffrine
+sen,2-105481,Guinguinéo,Kaolack
+sen,2-105482,Kaolack,Kaolack
+sen,2-105483,Nioro Du Rip,Kaolack
+sen,2-105484,Kolda,Kolda
+sen,2-105485,Médina Yoro Foula,Kolda
+sen,2-105486,Vélingara,Kolda
+sen,2-105487,Kédougou,Kédougou
+sen,2-105488,Salémata,Kédougou
+sen,2-105489,Saraya,Kédougou
+sen,2-105490,Kébémer,Louga
+sen,2-105491,Linguère,Louga
+sen,2-105492,Louga,Louga
+sen,2-105493,Kanel,Matam
+sen,2-105494,Matam,Matam
+sen,2-105495,Ranérou,Matam
+sen,2-105496,Dagana,Saint Louis
+sen,2-105497,Podor,Saint Louis
+sen,2-105498,Saint-Louis,Saint-Louis
+sen,2-105499,Bounkiling,Sédhiou
+sen,2-105500,Goudomp,Sédhiou
+sen,2-105501,Sédhiou,Sédhiou
+sen,2-105502,Bakel,Tambacounda
+sen,2-105503,Goudiry,Tambacounda
+sen,2-105504,Koumpentoum,Tambacounda
+sen,2-105505,Tambacounda,Tambacounda
+sen,2-105506,Mbour,Thiès
+sen,2-105507,Thiès,Thiès
+sen,2-105508,Tivaouane,Thiès
+sen,2-105509,Bignona,Ziguinchor
+sen,2-105510,Oussouye,Ziguinchor
+sen,2-105511,Ziguinchor,Ziguinchor
 uga,2-106246,Buikwe,Central
 uga,2-106247,Bukomansimbi,Central
 uga,2-106248,Butambala,Central
@@ -1010,6 +1414,122 @@ tza,2-106526,Mkinga,Tanga
 tza,2-106527,Muheza,Tanga
 tza,2-106528,Pangani,Tanga
 tza,2-106529,Tanga,Tanga
+zmb,2-106531,Chibombo,Central
+zmb,2-106532,Chisamba,Central
+zmb,2-106533,Chitambo,Central
+zmb,2-106534,Itezhi-Tezhi,Central
+zmb,2-106535,Kabwe,Central
+zmb,2-106536,Kapiri Mposhi,Central
+zmb,2-106537,Luano,Central
+zmb,2-106538,Mkushi,Central
+zmb,2-106539,Mumbwa,Central
+zmb,2-106540,Ngabwe,Central
+zmb,2-106541,Serenje,Central
+zmb,2-106542,Shibuyunji,Central
+zmb,2-106543,Chililabombwe,Copperbelt
+zmb,2-106544,Chingola,Copperbelt
+zmb,2-106545,Kalulushi,Copperbelt
+zmb,2-106546,Kitwe,Copperbelt
+zmb,2-106547,Luanshya,Copperbelt
+zmb,2-106548,Lufwanyama,Copperbelt
+zmb,2-106549,Masaiti,Copperbelt
+zmb,2-106550,Mpongwe,Copperbelt
+zmb,2-106551,Mufulira,Copperbelt
+zmb,2-106552,Ndola,Copperbelt
+zmb,2-106553,Chadiza,Eastern
+zmb,2-106554,Chasefu,Eastern
+zmb,2-106555,Chipangali,Eastern
+zmb,2-106556,Chipata,Eastern
+zmb,2-106557,Kasenengwa,Eastern
+zmb,2-106558,Katete,Eastern
+zmb,2-106559,Lumezi,Eastern
+zmb,2-106560,Lundazi,Eastern
+zmb,2-106561,Lusangazi,Eastern
+zmb,2-106562,Mambwe,Eastern
+zmb,2-106563,Nyimba,Eastern
+zmb,2-106564,Petauke,Eastern
+zmb,2-106565,Sinda,Eastern
+zmb,2-106566,Vubwi,Eastern
+zmb,2-106567,Chembe,Luapula
+zmb,2-106568,Chiengi,Luapula
+zmb,2-106569,Chifunabuli,Luapula
+zmb,2-106570,Chipili,Luapula
+zmb,2-106571,Kawambwa,Luapula
+zmb,2-106572,Lunga,Luapula
+zmb,2-106573,Mansa,Luapula
+zmb,2-106574,Milengi,Luapula
+zmb,2-106575,Mwansabombwe,Luapula
+zmb,2-106576,Mwense,Luapula
+zmb,2-106577,Nchelenge,Luapula
+zmb,2-106578,Samfya,Luapula
+zmb,2-106579,Chilanga,Lusaka
+zmb,2-106580,Chirundu,Lusaka
+zmb,2-106581,Chongwe,Lusaka
+zmb,2-106582,Kafue,Lusaka
+zmb,2-106583,Luangwa,Lusaka
+zmb,2-106584,Lusaka,Lusaka
+zmb,2-106585,Rufunsa,Lusaka
+zmb,2-106586,Chama,Muchiga
+zmb,2-106587,Chinsali,Muchiga
+zmb,2-106588,Isoka,Muchiga
+zmb,2-106589,Kanchibiya,Muchiga
+zmb,2-106590,Lavushimanda,Muchiga
+zmb,2-106591,Mafinga,Muchiga
+zmb,2-106592,Mpika,Muchiga
+zmb,2-106593,Nakonde,Muchiga
+zmb,2-106594,Shiwang'Andu,Muchiga
+zmb,2-106595,Chavuma,North-Western
+zmb,2-106596,Ikelenge,North-Western
+zmb,2-106597,Kabompo,North-Western
+zmb,2-106598,Kalumbila,North-Western
+zmb,2-106599,Kasempa,North-Western
+zmb,2-106600,Manyinga,North-Western
+zmb,2-106601,Mufumbwe,North-Western
+zmb,2-106602,Mushindano,North-Western
+zmb,2-106603,Mwinilunga,North-Western
+zmb,2-106604,Solwezi,North-Western
+zmb,2-106605,Zambezi,North-Western
+zmb,2-106606,Chilubi,Northern
+zmb,2-106607,Kaputa,Northern
+zmb,2-106608,Kasama,Northern
+zmb,2-106609,Lunte,Northern
+zmb,2-106610,Lupososhi,Northern
+zmb,2-106611,Luwingu,Northern
+zmb,2-106612,Mbala,Northern
+zmb,2-106613,Mporokoso,Northern
+zmb,2-106614,Mpulungu,Northern
+zmb,2-106615,Mungwi,Northern
+zmb,2-106616,Nsama,Northern
+zmb,2-106617,Senga Hill,Northern
+zmb,2-106618,Chikankanta,Southern
+zmb,2-106619,Choma,Southern
+zmb,2-106620,Gwembe,Southern
+zmb,2-106621,Kalomo,Southern
+zmb,2-106622,Kazungula,Southern
+zmb,2-106623,Livingstone,Southern
+zmb,2-106624,Mazabuka,Southern
+zmb,2-106625,Monze,Southern
+zmb,2-106626,Namwala,Southern
+zmb,2-106627,Pemba,Southern
+zmb,2-106628,Siavonga,Southern
+zmb,2-106629,Sinazongwe,Southern
+zmb,2-106630,Zimba,Southern
+zmb,2-106631,Kalabo,Western
+zmb,2-106632,Kaoma,Western
+zmb,2-106633,Limulunga,Western
+zmb,2-106634,Luampa,Western
+zmb,2-106635,Lukulu,Western
+zmb,2-106636,Mitete,Western
+zmb,2-106637,Mongu,Western
+zmb,2-106638,Mulobezi,Western
+zmb,2-106639,Mwandi,Western
+zmb,2-106640,Nalolo,Western
+zmb,2-106641,Nkeyema,Western
+zmb,2-106642,Senanga,Western
+zmb,2-106643,Sesheke,Western
+zmb,2-106644,Shangombo,Western
+zmb,2-106645,Sikongo,Western
+zmb,2-106646,Sioma,Western
 arg,2-106726,25 De Mayo,Buenos Aires
 arg,2-106727,9 De Julio,Buenos Aires
 arg,2-106728,Adolfo Alsina,Buenos Aires
@@ -1937,6 +2457,61 @@ can,2-113320,Division No. 16,Saskatchewan
 can,2-113321,Division No. 17,Saskatchewan
 can,2-113322,Division No. 18,Saskatchewan
 can,2-113323,Yukon,Yukon
+chl,2-113330,Antofagasta,Región De Antofagasta
+chl,2-113331,El Loa,Región De Antofagasta
+chl,2-113332,Tocopilla,Región De Antofagasta
+chl,2-113333,Arica,Región De Arica Y Parinacota
+chl,2-113334,Parinacota,Región De Arica Y Parinacota
+chl,2-113335,Chañaral,Región De Atacama
+chl,2-113336,Copiapó,Región De Atacama
+chl,2-113337,Huasco,Región De Atacama
+chl,2-113338,Aysén,Región De Aysén Del Gral. Ibañez Del Campo
+chl,2-113339,Capitán Prat,Región De Aysén Del Gral. Ibañez Del Campo
+chl,2-113340,Coyhaique,Región De Aysén Del Gral. Ibañez Del Campo
+chl,2-113341,General Carrera,Región De Aysén Del Gral. Ibañez Del Campo
+chl,2-113342,Choapa,Región De Coquimbo
+chl,2-113343,Elqui,Región De Coquimbo
+chl,2-113344,Limarí,Región De Coquimbo
+chl,2-113345,Cautín,Región De La Araucanía
+chl,2-113346,Malleco,Región De La Araucanía
+chl,2-113347,Chiloe,Región De Los Lagos
+chl,2-113348,Llanquihue,Región De Los Lagos
+chl,2-113349,Osorno,Región De Los Lagos
+chl,2-113350,Palena,Región De Los Lagos
+chl,2-113351,Ranco,Región De Los Ríos
+chl,2-113352,Valdivia,Región De Los Ríos
+chl,2-113353,Antártica Chilena,Región De Magallanes Y Antártica Chilena
+chl,2-113354,Magallanes,Región De Magallanes Y Antártica Chilena
+chl,2-113355,Tierra Del Fuego,Región De Magallanes Y Antártica Chilena
+chl,2-113356,Ultima Esperanza,Región De Magallanes Y Antártica Chilena
+chl,2-113357,Iquique,Región De Tarapacá
+chl,2-113358,Tamarugal,Región De Tarapacá
+chl,2-113360,Los Andes,Región De Valparaíso
+chl,2-113361,Marga Marga,Región De Valparaíso
+chl,2-113362,Petorca,Región De Valparaíso
+chl,2-113363,Quillota,Región De Valparaíso
+chl,2-113364,San Antonio,Región De Valparaíso
+chl,2-113365,San Felipe,Región De Valparaíso
+chl,2-113366,Valparaíso,Región De Valparaíso
+chl,2-113367,Diguillín,Región De Ñuble
+chl,2-113368,Itata,Región De Ñuble
+chl,2-113369,Punilla,Región De Ñuble
+chl,2-113370,Arauco,Región Del Bío-Bío
+chl,2-113371,Bío-Bío,Región Del Bío-Bío
+chl,2-113372,Concepción,Región Del Bío-Bío
+chl,2-113373,Cachapoal,Región Del Libertador Bernardo O'Higgins
+chl,2-113374,Cardenal Caro,Región Del Libertador Bernardo O'Higgins
+chl,2-113375,Colchagua,Región Del Libertador Bernardo O'Higgins
+chl,2-113376,Cauquenes,Región Del Maule
+chl,2-113377,Curicó,Región Del Maule
+chl,2-113378,Linares,Región Del Maule
+chl,2-113379,Talca,Región Del Maule
+chl,2-113380,Chacabuco,Región Metropolitana De Santiago
+chl,2-113381,Cordillera,Región Metropolitana De Santiago
+chl,2-113382,Maipo,Región Metropolitana De Santiago
+chl,2-113383,Melipilla,Región Metropolitana De Santiago
+chl,2-113384,Santiago,Región Metropolitana De Santiago
+chl,2-113385,Talagante,Región Metropolitana De Santiago
 col,2-113386,El Encanto,Amazonas
 col,2-113387,La Chorrera,Amazonas
 col,2-113388,La Pedrera,Amazonas
@@ -3051,6 +3626,171 @@ col,2-114504,Cumaribo,Vichada
 col,2-114505,La Primavera,Vichada
 col,2-114506,Puerto Carreno,Vichada
 col,2-114507,Santa Rosalia,Vichada
+cub,2-114590,Alquízar,Artemisa
+cub,2-114591,Artemisa,Artemisa
+cub,2-114592,Bahía Honda,Artemisa
+cub,2-114593,Bauta,Artemisa
+cub,2-114594,Caimito,Artemisa
+cub,2-114595,Candelaria,Artemisa
+cub,2-114596,Gaira De Melena,Artemisa
+cub,2-114597,Guanajay,Artemisa
+cub,2-114598,Mariel,Artemisa
+cub,2-114599,San Antonio De Los Baños,Artemisa
+cub,2-114600,San Cristóbal,Artemisa
+cub,2-114601,Camagüey,Camagüey
+cub,2-114602,Carlos Manuel De Céspedes,Camagüey
+cub,2-114604,Florida,Camagüey
+cub,2-114606,Jimaguayú,Camagüey
+cub,2-114607,Minas,Camagüey
+cub,2-114608,Najasa,Camagüey
+cub,2-114610,Santa Cruz Del Sur,Camagüey
+cub,2-114611,Sibanicú,Camagüey
+cub,2-114612,Sierra De Cubitas,Camagüey
+cub,2-114613,Vertientes,Camagüey
+cub,2-114614,Baraguá,Ciego De Ávila
+cub,2-114615,Bolivia,Ciego De Ávila
+cub,2-114616,Chambas,Ciego De Ávila
+cub,2-114617,Ciego De Ávila,Ciego De Ávila
+cub,2-114618,Ciro Redondo,Ciego De Ávila
+cub,2-114619,Florencia,Ciego De Ávila
+cub,2-114620,Majagua,Ciego De Ávila
+cub,2-114621,Morón,Ciego De Ávila
+cub,2-114622,Primero De Enero,Ciego De Ávila
+cub,2-114623,Venezuela,Ciego De Ávila
+cub,2-114624,Abreus,Cienfuegos
+cub,2-114625,Aguada De Pasajeros,Cienfuegos
+cub,2-114626,Cienfuegos,Cienfuegos
+cub,2-114627,Cruces,Cienfuegos
+cub,2-114628,Cumanayagua,Cienfuegos
+cub,2-114629,Lajas,Cienfuegos
+cub,2-114630,Palmira,Cienfuegos
+cub,2-114631,Rodas,Cienfuegos
+cub,2-114632,Bartolomé Masó,Granma
+cub,2-114633,Bayamo,Granma
+cub,2-114634,Buey Arriba,Granma
+cub,2-114635,Campechuela,Granma
+cub,2-114636,Cauto Cristo,Granma
+cub,2-114637,Guisa,Granma
+cub,2-114638,Jiguaní,Granma
+cub,2-114639,Manzanillo,Granma
+cub,2-114640,Media Luna,Granma
+cub,2-114641,Niquero,Granma
+cub,2-114642,Pilón,Granma
+cub,2-114643,Rio Cauto,Granma
+cub,2-114644,Yara,Granma
+cub,2-114645,Baracoa,Guantánamo
+cub,2-114647,Caimanera,Guantánamo
+cub,2-114648,El Salvador,Guantánamo
+cub,2-114649,Guantánamo,Guantánamo
+cub,2-114650,Imías,Guantánamo
+cub,2-114651,Maisí,Guantánamo
+cub,2-114652,Manuel Tames,Guantánamo
+cub,2-114653,Niceto Pérez,Guantánamo
+cub,2-114654,San Antonio Del Sur,Guantánamo
+cub,2-114655,Yateras,Guantánamo
+cub,2-114656,Antilla,Holguín
+cub,2-114657,Banes,Holguín
+cub,2-114658,Boguano,Holguín
+cub,2-114659,Cacocum,Holguín
+cub,2-114660,Calixto García,Holguín
+cub,2-114661,Cueto,Holguín
+cub,2-114662,Frank País,Holguín
+cub,2-114663,Gibara,Holguín
+cub,2-114664,Holguín,Holguín
+cub,2-114665,Mayarí,Holguín
+cub,2-114666,Moa,Holguín
+cub,2-114667,Rafael Freyre,Holguín
+cub,2-114668,Sagua De Tánamo,Holguín
+cub,2-114669,Urbano Noris,Holguín
+cub,2-114670,Isla De La Juventud,Isla De La Juventud
+cub,2-114671,Arroyo Naranjo,La Habana
+cub,2-114672,Boyeros,La Habana
+cub,2-114673,Centro Habana,La Habana
+cub,2-114674,Cerro,La Habana
+cub,2-114675,Cotorro,La Habana
+cub,2-114676,Diez De Octubre,La Habana
+cub,2-114677,Guanabacoa,La Habana
+cub,2-114678,La Habana Del Este,La Habana
+cub,2-114679,La Habana Vieja,La Habana
+cub,2-114680,La Lisa,La Habana
+cub,2-114681,Marianao,La Habana
+cub,2-114682,Playa,La Habana
+cub,2-114683,Plaza De La Revolución,La Habana
+cub,2-114684,Regla,La Habana
+cub,2-114685,San Miguel Del Padrón,La Habana
+cub,2-114686,Amancio Rodriguez,Las Tunas
+cub,2-114687,Colombia,Las Tunas
+cub,2-114688,Jesús Menéndez,Las Tunas
+cub,2-114689,Jobabo,Las Tunas
+cub,2-114690,Las Tunas,Las Tunas
+cub,2-114691,Majibacoa,Las Tunas
+cub,2-114692,Manatí,Las Tunas
+cub,2-114693,Puerto Padre,Las Tunas
+cub,2-114694,Calimete,Matanzas
+cub,2-114695,Ciénaga De Zapata,Matanzas
+cub,2-114696,Colón,Matanzas
+cub,2-114697,Cárdenas,Matanzas
+cub,2-114698,Jagüey Grande,Matanzas
+cub,2-114699,Jovellanos,Matanzas
+cub,2-114700,Limonar,Matanzas
+cub,2-114701,Los Arabos,Matanzas
+cub,2-114702,Martí,Matanzas
+cub,2-114703,Matanzas,Matanzas
+cub,2-114704,Pedro Betancourt,Matanzas
+cub,2-114705,Perico,Matanzas
+cub,2-114706,Unión De Reyes,Matanzas
+cub,2-114707,Batabanó,Mayabeque
+cub,2-114708,Bejucal,Mayabeque
+cub,2-114709,Gaines,Mayabeque
+cub,2-114710,Jaruco,Mayabeque
+cub,2-114711,Madruga,Mayabeque
+cub,2-114712,Melena Del Sur,Mayabeque
+cub,2-114713,Nueva Paz,Mayabeque
+cub,2-114714,Quivicán,Mayabeque
+cub,2-114715,San José De Las Lajas,Mayabeque
+cub,2-114716,San Nicolás,Mayabeque
+cub,2-114717,Santa Cruz Del Norte,Mayabeque
+cub,2-114718,Consolación Del Sur,Pinar Del Río
+cub,2-114719,Guane,Pinar Del Río
+cub,2-114720,La Palma,Pinar Del Río
+cub,2-114721,Los Palacios,Pinar Del Río
+cub,2-114722,Mantua,Pinar Del Río
+cub,2-114723,Minas De Matahambre,Pinar Del Río
+cub,2-114724,Pinar Del Río,Pinar Del Río
+cub,2-114725,San Juan Y Martínez,Pinar Del Río
+cub,2-114726,San Luís,Pinar Del Río
+cub,2-114727,Sandino,Pinar Del Río
+cub,2-114728,Viñales,Pinar Del Río
+cub,2-114729,Cabaiguán,Sancti Spíritus
+cub,2-114730,Fomento,Sancti Spíritus
+cub,2-114731,Jatibonico,Sancti Spíritus
+cub,2-114732,La Sierpe,Sancti Spíritus
+cub,2-114733,Sancti Spíritus,Sancti Spíritus
+cub,2-114734,Taguasco,Sancti Spíritus
+cub,2-114735,Trinidad,Sancti Spíritus
+cub,2-114736,Yaguajay,Sancti Spíritus
+cub,2-114737,Contramaestre,Santiago De Cuba
+cub,2-114738,Guamá,Santiago De Cuba
+cub,2-114739,Mella,Santiago De Cuba
+cub,2-114740,Palma Soriano,Santiago De Cuba
+cub,2-114741,San Luis,Santiago De Cuba
+cub,2-114742,Santiago De Cuba,Santiago De Cuba
+cub,2-114743,Segundo Frente,Santiago De Cuba
+cub,2-114744,Songo - La Maya,Santiago De Cuba
+cub,2-114745,Tercer Frente,Santiago De Cuba
+cub,2-114746,Caibarién,Villa Clara
+cub,2-114747,Camajuaní,Villa Clara
+cub,2-114748,Cifuentes,Villa Clara
+cub,2-114749,Corralillo,Villa Clara
+cub,2-114750,Encrucijada,Villa Clara
+cub,2-114751,Manicaragua,Villa Clara
+cub,2-114752,Placetas,Villa Clara
+cub,2-114753,Quemado De Güines,Villa Clara
+cub,2-114754,Ranchuelo,Villa Clara
+cub,2-114755,Remedios,Villa Clara
+cub,2-114756,Sagua La Grande,Villa Clara
+cub,2-114757,Santa Clara,Villa Clara
+cub,2-114758,Santo Domingo,Villa Clara
 ecu,2-114801,Camilo Ponce Enriquez,Azuay
 ecu,2-114802,Chordeleg,Azuay
 ecu,2-114803,Cuenca,Azuay
@@ -3911,6 +4651,235 @@ hnd,2-116054,Sulaco,Yoro
 hnd,2-116055,Victoria,Yoro
 hnd,2-116056,Yorito,Yoro
 hnd,2-116057,Yoro,Yoro
+nic,2-118572,Boaco,Boaco
+nic,2-118573,Camoapa,Boaco
+nic,2-118574,San Jose De Los Remates,Boaco
+nic,2-118575,San Lorenzo,Boaco
+nic,2-118576,Santa Lucia,Boaco
+nic,2-118577,Teustepe,Boaco
+nic,2-118578,Diriamba,Carazo
+nic,2-118579,Dolores,Carazo
+nic,2-118580,El Rosario,Carazo
+nic,2-118581,Jinotepe,Carazo
+nic,2-118582,La Conquista,Carazo
+nic,2-118583,La Paz De Carazo,Carazo
+nic,2-118584,San Marcos,Carazo
+nic,2-118585,Santa Teresa,Carazo
+nic,2-118586,Chichigalpa,Chinandega
+nic,2-118587,Chinandega,Chinandega
+nic,2-118588,Cinco Pinos,Chinandega
+nic,2-118589,Corinto,Chinandega
+nic,2-118590,El Realejo,Chinandega
+nic,2-118591,El Viejo,Chinandega
+nic,2-118592,Posoltega,Chinandega
+nic,2-118593,Puerto Morazan,Chinandega
+nic,2-118594,San Francisco Del Norte,Chinandega
+nic,2-118595,San Pedro Del Norte,Chinandega
+nic,2-118596,Santo Tomas Del Norte,Chinandega
+nic,2-118597,Somotillo,Chinandega
+nic,2-118598,Villanueva,Chinandega
+nic,2-118599,Acoyapa,Chontales
+nic,2-118600,Comalapa,Chontales
+nic,2-118601,El Coral,Chontales
+nic,2-118602,Juigalpa,Chontales
+nic,2-118603,La Libertad,Chontales
+nic,2-118604,San Francisco De Cuapa,Chontales
+nic,2-118605,San Pedro De Lovago,Chontales
+nic,2-118606,Santo Domingo,Chontales
+nic,2-118607,Santo Tomas,Chontales
+nic,2-118608,Villa Sandino,Chontales
+nic,2-118609,Condega,Estelí
+nic,2-118610,Esteli,Estelí
+nic,2-118611,La Trinidad,Estelí
+nic,2-118612,Pueblo Nuevo,Estelí
+nic,2-118613,San Juan De Limay,Estelí
+nic,2-118614,San Nicolas,Estelí
+nic,2-118615,Diria,Granada
+nic,2-118616,Diriomo,Granada
+nic,2-118617,Granada,Granada
+nic,2-118618,Nandaime,Granada
+nic,2-118619,El Cua,Jinotega
+nic,2-118620,Jinotega,Jinotega
+nic,2-118621,La Concordia,Jinotega
+nic,2-118622,San Jose De Bocay,Jinotega
+nic,2-118623,San Rafael Del Norte,Jinotega
+nic,2-118624,San Sebastián De Yalí,Jinotega
+nic,2-118625,Santa Maria De Pantasma,Jinotega
+nic,2-118626,Wiwili De Jinotega,Jinotega
+nic,2-118627,Achuapa,León
+nic,2-118628,El Jicaral,León
+nic,2-118629,El Sauce,León
+nic,2-118630,La Paz Centro,León
+nic,2-118631,Larreynaga,León
+nic,2-118632,Leon,León
+nic,2-118633,Nagarote,León
+nic,2-118634,Quezalguaque,León
+nic,2-118635,Santa Rosa Del Penon,León
+nic,2-118636,Telica,León
+nic,2-118637,Las Sabanas,Madriz
+nic,2-118638,Palacaguina,Madriz
+nic,2-118639,San Jose De Cusmapa,Madriz
+nic,2-118640,San Juan Del Rio Coco,Madriz
+nic,2-118641,San Lucas,Madriz
+nic,2-118642,Somoto,Madriz
+nic,2-118643,Telpaneca,Madriz
+nic,2-118644,Totogalpa,Madriz
+nic,2-118645,Yalaguina,Madriz
+nic,2-118646,Ciudad Sandino,Managua
+nic,2-118647,El Crucero,Managua
+nic,2-118648,Managua,Managua
+nic,2-118649,Mateare,Managua
+nic,2-118650,San Francisco Libre,Managua
+nic,2-118651,San Rafael Del Sur,Managua
+nic,2-118652,Ticuantepe,Managua
+nic,2-118653,Tipitapa,Managua
+nic,2-118654,Villa El Carmen,Managua
+nic,2-118655,Catarina,Masaya
+nic,2-118656,La Concepcion,Masaya
+nic,2-118657,Masatepe,Masaya
+nic,2-118658,Masaya,Masaya
+nic,2-118659,Nandasmo,Masaya
+nic,2-118660,Nindiri,Masaya
+nic,2-118661,Niquinohomo,Masaya
+nic,2-118662,San Juan De Oriente,Masaya
+nic,2-118663,Tisma,Masaya
+nic,2-118664,Ciudad Dario,Matagalpa
+nic,2-118665,El Tuma - La Dalia,Matagalpa
+nic,2-118666,Esquipulas,Matagalpa
+nic,2-118667,Matagalpa,Matagalpa
+nic,2-118668,Matiguas,Matagalpa
+nic,2-118669,Muy Muy,Matagalpa
+nic,2-118670,Rancho Grande,Matagalpa
+nic,2-118671,Rio Blanco,Matagalpa
+nic,2-118672,San Dionisio,Matagalpa
+nic,2-118673,San Isidro,Matagalpa
+nic,2-118674,San Ramon,Matagalpa
+nic,2-118675,Sebaco,Matagalpa
+nic,2-118676,Terrabona,Matagalpa
+nic,2-118677,Ciudad Antigua,Nueva Segovia
+nic,2-118678,Dipilto,Nueva Segovia
+nic,2-118679,Jalapa,Nueva Segovia
+nic,2-118680,Jicaro,Nueva Segovia
+nic,2-118681,Macuelizo,Nueva Segovia
+nic,2-118682,Mozonte,Nueva Segovia
+nic,2-118683,Murra,Nueva Segovia
+nic,2-118684,Ocotal,Nueva Segovia
+nic,2-118685,Quilali,Nueva Segovia
+nic,2-118686,San Fernando,Nueva Segovia
+nic,2-118687,Santa Maria,Nueva Segovia
+nic,2-118688,Wiwili De Nueva Segovia,Nueva Segovia
+nic,2-118689,Bonanza,Región Autónoma Atlántico Norte
+nic,2-118690,Mulukuku,Región Autónoma Atlántico Norte
+nic,2-118691,Prinzapolka,Región Autónoma Atlántico Norte
+nic,2-118692,Puerto Cabezas,Región Autónoma Atlántico Norte
+nic,2-118693,Rosita,Región Autónoma Atlántico Norte
+nic,2-118694,Siuna,Región Autónoma Atlántico Norte
+nic,2-118695,Waslala,Región Autónoma Atlántico Norte
+nic,2-118696,Waspam,Región Autónoma Atlántico Norte
+nic,2-118697,Bluefields,Región Autónoma Atlántico Sur
+nic,2-118698,Corn Island,Región Autónoma Atlántico Sur
+nic,2-118699,Desembocadura De Rio Grande,Región Autónoma Atlántico Sur
+nic,2-118700,El Ayote,Región Autónoma Atlántico Sur
+nic,2-118701,El Rama,Región Autónoma Atlántico Sur
+nic,2-118702,El Tortuguero,Región Autónoma Atlántico Sur
+nic,2-118703,Kukrahill,Región Autónoma Atlántico Sur
+nic,2-118704,La Cruz De Rio Grande,Región Autónoma Atlántico Sur
+nic,2-118705,Laguna De Perlas,Región Autónoma Atlántico Sur
+nic,2-118706,Muelle De Los Bueyes,Región Autónoma Atlántico Sur
+nic,2-118707,Nueva Guinea,Región Autónoma Atlántico Sur
+nic,2-118708,Paiwas,Región Autónoma Atlántico Sur
+nic,2-118709,Altagracia,Rivas
+nic,2-118710,Belen,Rivas
+nic,2-118711,Buenos Aires,Rivas
+nic,2-118712,Cardenas,Rivas
+nic,2-118713,Moyogalpa,Rivas
+nic,2-118714,Potosi,Rivas
+nic,2-118715,Rivas,Rivas
+nic,2-118716,San Jorge,Rivas
+nic,2-118717,San Juan Del Sur,Rivas
+nic,2-118718,Tola,Rivas
+nic,2-118719,El Almendro,Río San Juan
+nic,2-118720,El Castillo,Río San Juan
+nic,2-118721,Morrito,Río San Juan
+nic,2-118722,San Carlos,Río San Juan
+nic,2-118723,San Juan De Nicaragua,Río San Juan
+nic,2-118724,San Miguelito,Río San Juan
+pan,2-118725,Bocas Del Toro,Bocas Del Toro
+pan,2-118726,Changuinola,Bocas Del Toro
+pan,2-118727,Chiriquí Grande,Bocas Del Toro
+pan,2-118728,Alanje,Chiriquí
+pan,2-118729,Barú,Chiriquí
+pan,2-118730,Boquerón,Chiriquí
+pan,2-118731,Boquete,Chiriquí
+pan,2-118732,Bugaba,Chiriquí
+pan,2-118733,David,Chiriquí
+pan,2-118734,Dolega,Chiriquí
+pan,2-118735,Gualaca,Chiriquí
+pan,2-118736,Remedios,Chiriquí
+pan,2-118737,Renacimiento,Chiriquí
+pan,2-118738,San Félix,Chiriquí
+pan,2-118739,San Lorenzo,Chiriquí
+pan,2-118740,Tolé,Chiriquí
+pan,2-118741,Aguadulce,Coclé
+pan,2-118742,Antón,Coclé
+pan,2-118743,La Pintada,Coclé
+pan,2-118744,Natá,Coclé
+pan,2-118745,Olá,Coclé
+pan,2-118746,Penonomé,Coclé
+pan,2-118747,Chagres,Colón
+pan,2-118748,Colón,Colón
+pan,2-118749,Donoso,Colón
+pan,2-118750,Portobelo,Colón
+pan,2-118751,Santa Isabel,Colón
+pan,2-118752,Chepigana,Darién
+pan,2-118753,Pinogana,Darién
+pan,2-118754,Cémaco,Emberá
+pan,2-118755,Sambú,Emberá
+pan,2-118756,Chitré,Herrera
+pan,2-118757,Las Minas,Herrera
+pan,2-118758,Los Pozos,Herrera
+pan,2-118759,Ocú,Herrera
+pan,2-118760,Parita,Herrera
+pan,2-118761,Pesé,Herrera
+pan,2-118762,Santa María,Herrera
+pan,2-118763,Kuna Yala,Kuna Yala
+pan,2-118764,Guararé,Los Santos
+pan,2-118765,Las Tablas,Los Santos
+pan,2-118766,Los Santos,Los Santos
+pan,2-118767,Macaracas,Los Santos
+pan,2-118768,Pedasí,Los Santos
+pan,2-118769,Pocrí,Los Santos
+pan,2-118770,Tonosí,Los Santos
+pan,2-118771,Besiko,Ngöbe Buglé
+pan,2-118772,Kankintú,Ngöbe Buglé
+pan,2-118773,Kusapín,Ngöbe Buglé
+pan,2-118774,Mironó,Ngöbe Buglé
+pan,2-118775,Müna,Ngöbe Buglé
+pan,2-118776,Nole Duima,Ngöbe Buglé
+pan,2-118777,Ñürüm,Ngöbe Buglé
+pan,2-118778,Balboa,Panamá
+pan,2-118779,Chepo,Panamá
+pan,2-118780,Chimán,Panamá
+pan,2-118781,Panamá,Panamá
+pan,2-118782,San Miguelito,Panamá
+pan,2-118783,Taboga,Panamá
+pan,2-118784,Arraiján,Panamá Oeste
+pan,2-118785,Capira,Panamá Oeste
+pan,2-118786,Chame,Panamá Oeste
+pan,2-118787,La Chorrera,Panamá Oeste
+pan,2-118788,San Carlos,Panamá Oeste
+pan,2-118789,Atalaya,Veraguas
+pan,2-118790,Calobre,Veraguas
+pan,2-118791,Cañazas,Veraguas
+pan,2-118792,La Mesa,Veraguas
+pan,2-118793,Las Palmas,Veraguas
+pan,2-118794,Mariato,Veraguas
+pan,2-118795,Montijo,Veraguas
+pan,2-118796,Río De Jesús,Veraguas
+pan,2-118797,San Francisco,Veraguas
+pan,2-118798,Santa Fe,Veraguas
+pan,2-118799,Santiago,Veraguas
+pan,2-118800,Soná,Veraguas
 pry,2-118801,Bahía Negra,Alto Paraguay
 pry,2-118802,Carmelo Peralta,Alto Paraguay
 pry,2-118803,Fuerte Olimpo,Alto Paraguay
@@ -4356,6 +5325,464 @@ per,2-119243,Atalaya,Ucayali
 per,2-119244,Coronel Portillo,Ucayali
 per,2-119245,Padre Abad,Ucayali
 per,2-119246,Purus,Ucayali
+ury,2-123145,N.A3,Artigas
+ury,2-123147,N.A5,Artigas
+ury,2-123148,N.A6,Artigas
+ury,2-123150,N.A8,Artigas
+ury,2-123152,N.A162,Canelones
+ury,2-123153,N.A165,Canelones
+ury,2-123154,N.A171,Canelones
+ury,2-123155,N.A172,Canelones
+ury,2-123156,N.A175,Canelones
+ury,2-123157,N.A181,Canelones
+ury,2-123158,N.A182,Canelones
+ury,2-123159,N.A183,Canelones
+ury,2-123160,N.A324,Canelones
+ury,2-123161,N.A338,Canelones
+ury,2-123162,N.A340,Canelones
+ury,2-123163,N.A342,Canelones
+ury,2-123164,N.A343,Canelones
+ury,2-123165,N.A344,Canelones
+ury,2-123167,N.A347,Canelones
+ury,2-123168,N.A348,Canelones
+ury,2-123169,N.A349,Canelones
+ury,2-123170,N.A34,Cerro Largo
+ury,2-123172,N.A47,Cerro Largo
+ury,2-123173,N.A52,Cerro Largo
+ury,2-123175,N.A55,Cerro Largo
+ury,2-123180,N.A66,Cerro Largo
+ury,2-123183,N.A145,Colonia
+ury,2-123185,N.A152,Colonia
+ury,2-123186,N.A197,Colonia
+ury,2-123187,N.A310,Colonia
+ury,2-123188,N.A314,Colonia
+ury,2-123189,N.A315,Colonia
+ury,2-123190,N.A356,Colonia
+ury,2-123191,N.A382,Colonia
+ury,2-123192,N.A461,Colonia
+ury,2-123193,N.A528,Colonia
+ury,2-123194,N.A531,Colonia
+ury,2-123195,N.A540,Colonia
+ury,2-123196,N.A114,Durazno
+ury,2-123198,N.A71,Durazno
+ury,2-123200,N.A79,Durazno
+ury,2-123201,N.A80,Durazno
+ury,2-123202,N.A81,Durazno
+ury,2-123205,N.A92,Durazno
+ury,2-123207,N.A95,Durazno
+ury,2-123210,N.A102,Flores
+ury,2-123216,N.A113,Florida
+ury,2-123220,N.A131,Florida
+ury,2-123222,N.A135,Florida
+ury,2-123223,N.A140,Florida
+ury,2-123224,N.A141,Florida
+ury,2-123225,N.A147,Florida
+ury,2-123226,N.A149,Florida
+ury,2-123227,N.A169,Florida
+ury,2-123229,N.A110,Lavalleja
+ury,2-123230,N.A115,Lavalleja
+ury,2-123233,N.A137,Lavalleja
+ury,2-123238,N.A161,Lavalleja
+ury,2-123239,N.A166,Lavalleja
+ury,2-123240,N.A179,Lavalleja
+ury,2-123241,N.A307,Maldonado
+ury,2-123244,N.A337,Maldonado
+ury,2-123245,N.A339,Maldonado
+ury,2-123246,N.A341,Maldonado
+ury,2-123247,N.A345,Maldonado
+ury,2-123248,N.A351,Maldonado
+ury,2-123249,N.A523,Maldonado
+ury,2-123250,N.A354,Montevideo
+ury,2-123251,N.A26,Paysandú
+ury,2-123255,N.A39,Paysandú
+ury,2-123259,N.A48,Paysandú
+ury,2-123260,N.A49,Paysandú
+ury,2-123262,N.A56,Paysandú
+ury,2-123263,N.A12,Rivera
+ury,2-123265,N.A16,Rivera
+ury,2-123267,N.A23,Rivera
+ury,2-123269,N.A28,Rivera
+ury,2-123270,N.a22,Rivera
+ury,2-123271,N.A103,Rocha
+ury,2-123272,N.A128,Rocha
+ury,2-123273,N.A289,Rocha
+ury,2-123274,N.A291,Rocha
+ury,2-123278,N.A320,Rocha
+ury,2-123279,N.A328,Rocha
+ury,2-123281,N.A58,Río Negro
+ury,2-123283,N.A60,Río Negro
+ury,2-123286,N.A70,Río Negro
+ury,2-123287,N.A73,Río Negro
+ury,2-123290,N.A76,Río Negro
+ury,2-123292,N.A99,Río Negro
+ury,2-123293,N.A11,Salto
+ury,2-123294,N.A13,Salto
+ury,2-123296,N.A150,Salto
+ury,2-123297,N.A151,Salto
+ury,2-123298,N.A18,Salto
+ury,2-123299,N.A19,Salto
+ury,2-123304,N.A153,San José
+ury,2-123305,N.A154,San José
+ury,2-123306,N.A159,San José
+ury,2-123308,N.A312,San José
+ury,2-123309,N.A336,San José
+ury,2-123310,N.A105,Soriano
+ury,2-123312,N.A111,Soriano
+ury,2-123314,N.A120,Soriano
+ury,2-123315,N.A122,Soriano
+ury,2-123316,N.A123,Soriano
+ury,2-123318,N.A126,Soriano
+ury,2-123319,N.A129,Soriano
+ury,2-123320,N.A136,Soriano
+ury,2-123327,N.A30,Tacuarembó
+ury,2-123328,N.A32,Tacuarembó
+ury,2-123329,N.A33,Tacuarembó
+ury,2-123330,N.A36,Tacuarembó
+ury,2-123331,N.A38,Tacuarembó
+ury,2-123334,N.A44,Tacuarembó
+ury,2-123335,N.A51,Tacuarembó
+ury,2-123338,N.A1,Treinta Y Tres
+ury,2-123339,N.A104,Treinta Y Tres
+ury,2-123342,N.A82,Treinta Y Tres
+ury,2-123343,N.A83,Treinta Y Tres
+ury,2-123344,N.A86,Treinta Y Tres
+ury,2-123347,N.A91,Treinta Y Tres
+ven,2-123348,Autonomo Alto Orinoco,Amazonas
+ven,2-123349,Autonomo Atabapo,Amazonas
+ven,2-123350,Autonomo Atures,Amazonas
+ven,2-123351,Autonomo Autana,Amazonas
+ven,2-123352,Autonomo Maroa,Amazonas
+ven,2-123353,Autonomo Rio Negro,Amazonas
+ven,2-123354,Manapiare,Amazonas
+ven,2-123355,Anaco,Anzoategui
+ven,2-123356,Aragua,Anzoategui
+ven,2-123357,Diego Bautista Urbaneja,Anzoategui
+ven,2-123358,Fernando De Penalver,Anzoategui
+ven,2-123359,Francisco De Miranda,Anzoategui
+ven,2-123360,Francisco Del Carmen Carvajal,Anzoategui
+ven,2-123361,Guanta,Anzoategui
+ven,2-123362,Independencia,Anzoategui
+ven,2-123363,Jose Gregorio Monagas,Anzoategui
+ven,2-123364,Juan Antonio Sotillo,Anzoategui
+ven,2-123365,Juan Manuel Cajigal,Anzoategui
+ven,2-123366,Libertad,Anzoategui
+ven,2-123367,Manuel Ezequiel Bruzual,Anzoategui
+ven,2-123368,Pedro Maria Freites,Anzoategui
+ven,2-123369,Piritu,Anzoategui
+ven,2-123370,San Jose De Guanipa,Anzoategui
+ven,2-123371,San Juan De Capistrano,Anzoategui
+ven,2-123372,Santa Ana,Anzoategui
+ven,2-123373,Simon Bolivar,Anzoategui
+ven,2-123374,Simon Rodriguez,Anzoategui
+ven,2-123375,Sir Arthur Mc Gregor,Anzoategui
+ven,2-123376,Achaguas,Apure
+ven,2-123377,Biruaca,Apure
+ven,2-123378,Munoz,Apure
+ven,2-123379,Paez,Apure
+ven,2-123380,Pedro Camejo,Apure
+ven,2-123381,Romulo Gallegos,Apure
+ven,2-123382,San Fernando,Apure
+ven,2-123383,Bolivar,Aragua
+ven,2-123384,Camatagua,Aragua
+ven,2-123385,Ezequiel Zamora,Aragua
+ven,2-123386,Francisco Linares Alcantara,Aragua
+ven,2-123387,Girardot,Aragua
+ven,2-123388,Jose Angel Lamas,Aragua
+ven,2-123389,Jose Felix Ribas,Aragua
+ven,2-123390,Jose Rafael Revenga,Aragua
+ven,2-123391,Libertador,Aragua
+ven,2-123392,Mario Briceno Iragorri,Aragua
+ven,2-123393,Ocumare De La Costa De Oro,Aragua
+ven,2-123394,San Casimiro,Aragua
+ven,2-123395,San Sebastian,Aragua
+ven,2-123396,Santiago Marino,Aragua
+ven,2-123397,Santos Michelena,Aragua
+ven,2-123398,Sucre,Aragua
+ven,2-123399,Tovar,Aragua
+ven,2-123400,Urdaneta,Aragua
+ven,2-123401,Alberto Arvelo Torrealba,Barinas
+ven,2-123402,Andres Eloy Blanco,Barinas
+ven,2-123403,Antonio Jose De Sucre,Barinas
+ven,2-123404,Arismendi,Barinas
+ven,2-123405,Barinas,Barinas
+ven,2-123406,Bolivar,Barinas
+ven,2-123407,Cruz Paredes,Barinas
+ven,2-123408,Ezequiel Zamora,Barinas
+ven,2-123409,Obispos,Barinas
+ven,2-123410,Pedraza,Barinas
+ven,2-123411,Rojas,Barinas
+ven,2-123412,Sosa,Barinas
+ven,2-123413,Angostura Del Orinoco,Bolivar
+ven,2-123414,Bolivariano Angostura,Bolivar
+ven,2-123415,Caroni,Bolivar
+ven,2-123416,Cedeno,Bolivar
+ven,2-123417,El Callao,Bolivar
+ven,2-123418,Gran Sabana,Bolivar
+ven,2-123419,Padre Pedro Chien,Bolivar
+ven,2-123420,Piar,Bolivar
+ven,2-123421,Roscio,Bolivar
+ven,2-123422,Sifontes,Bolivar
+ven,2-123423,Sucre,Bolivar
+ven,2-123424,Bejuma,Carabobo
+ven,2-123425,Carlos Arvelo,Carabobo
+ven,2-123426,Diego Ibarra,Carabobo
+ven,2-123427,Guacara,Carabobo
+ven,2-123428,Juan Jose Mora,Carabobo
+ven,2-123429,Libertador,Carabobo
+ven,2-123430,Los Guayos,Carabobo
+ven,2-123431,Miranda,Carabobo
+ven,2-123432,Montalban,Carabobo
+ven,2-123433,Naguanagua,Carabobo
+ven,2-123434,Puerto Cabello,Carabobo
+ven,2-123435,San Diego,Carabobo
+ven,2-123436,San Joaquin,Carabobo
+ven,2-123437,Valencia,Carabobo
+ven,2-123438,Anzoategui,Cojedes
+ven,2-123439,Ezequiel Zamora,Cojedes
+ven,2-123440,Girardot,Cojedes
+ven,2-123441,Lima Blanco,Cojedes
+ven,2-123442,Pao De San Juan Bautista,Cojedes
+ven,2-123443,Ricaurte,Cojedes
+ven,2-123444,Romulo Gallegos,Cojedes
+ven,2-123445,Tinaco,Cojedes
+ven,2-123446,Tinaquillo,Cojedes
+ven,2-123447,Antonio Diaz,Delta Amacuro
+ven,2-123448,Casacoima,Delta Amacuro
+ven,2-123449,Pedernales,Delta Amacuro
+ven,2-123450,Tucupita,Delta Amacuro
+ven,2-123451,Libertador,Distrito Capital
+ven,2-123452,Acosta,Falcon
+ven,2-123453,Bolivar,Falcon
+ven,2-123454,Buchivacoa,Falcon
+ven,2-123455,Cacique Manaure,Falcon
+ven,2-123456,Carirubana,Falcon
+ven,2-123457,Colina,Falcon
+ven,2-123458,Dabajuro,Falcon
+ven,2-123459,Democracia,Falcon
+ven,2-123460,Falcon,Falcon
+ven,2-123461,Federacion,Falcon
+ven,2-123462,Jacura,Falcon
+ven,2-123463,Los Taques,Falcon
+ven,2-123464,Mauroa,Falcon
+ven,2-123465,Miranda,Falcon
+ven,2-123466,Monsenor Iturriza,Falcon
+ven,2-123467,Palmasola,Falcon
+ven,2-123468,Petit,Falcon
+ven,2-123469,Piritu,Falcon
+ven,2-123470,San Francisco,Falcon
+ven,2-123471,Silva,Falcon
+ven,2-123472,Sucre,Falcon
+ven,2-123473,Tocopero,Falcon
+ven,2-123474,Union,Falcon
+ven,2-123475,Urumaco,Falcon
+ven,2-123476,Zamora,Falcon
+ven,2-123483,Isla la Tortuga,Federal Dependencies
+ven,2-123487,Camaguan,Guarico
+ven,2-123488,Chaguaramas,Guarico
+ven,2-123489,El Socorro,Guarico
+ven,2-123490,Francisco De Miranda,Guarico
+ven,2-123491,Jose Felix Ribas,Guarico
+ven,2-123492,Jose Tadeo Monagas,Guarico
+ven,2-123493,Juan German Roscio,Guarico
+ven,2-123494,Julian Mellado,Guarico
+ven,2-123495,Las Mercedes,Guarico
+ven,2-123496,Leonardo Infante,Guarico
+ven,2-123497,Ortiz,Guarico
+ven,2-123498,Pedro Zaraza,Guarico
+ven,2-123499,San Geronimo De Guayabal,Guarico
+ven,2-123500,San Jose De Guaribe,Guarico
+ven,2-123501,Santa Maria De Ipire,Guarico
+ven,2-123502,Vargas,La Guaira
+ven,2-123503,Andres Eloy Blanco,Lara
+ven,2-123504,Crespo,Lara
+ven,2-123505,Iribarren,Lara
+ven,2-123506,Jimenez,Lara
+ven,2-123507,Moran,Lara
+ven,2-123508,Palavecino,Lara
+ven,2-123509,Simon Planas,Lara
+ven,2-123510,Torres,Lara
+ven,2-123511,Urdaneta,Lara
+ven,2-123512,Alberto Adriani,Merida
+ven,2-123513,Andres Bello,Merida
+ven,2-123514,Antonio Pinto Salinas,Merida
+ven,2-123515,Aricagua,Merida
+ven,2-123516,Arzobispo Chacon,Merida
+ven,2-123517,Campo Elias,Merida
+ven,2-123518,Caracciolo Parra Olmedo,Merida
+ven,2-123519,Cardenal Quintero,Merida
+ven,2-123520,Guaraque,Merida
+ven,2-123521,Julio Cesar Sala,Merida
+ven,2-123522,Justo Briceno,Merida
+ven,2-123523,Libertador,Merida
+ven,2-123524,Miranda,Merida
+ven,2-123525,Obispo Ramos De Lora,Merida
+ven,2-123526,Padre Noguera,Merida
+ven,2-123527,Pueblo Llano,Merida
+ven,2-123528,Rangel,Merida
+ven,2-123529,Rivas Davila,Merida
+ven,2-123530,Santos Marquina,Merida
+ven,2-123531,Sucre,Merida
+ven,2-123532,Tovar,Merida
+ven,2-123533,Tulio Febres Cordero,Merida
+ven,2-123534,Zea,Merida
+ven,2-123535,Acevedo,Miranda
+ven,2-123536,Andres Bello,Miranda
+ven,2-123537,Baruta,Miranda
+ven,2-123538,Bolivariano Guaicaipuro,Miranda
+ven,2-123539,Brion,Miranda
+ven,2-123540,Buroz,Miranda
+ven,2-123541,Carrizal,Miranda
+ven,2-123542,Chacao,Miranda
+ven,2-123543,Cristobal Rojas,Miranda
+ven,2-123544,El Hatillo,Miranda
+ven,2-123545,Independencia,Miranda
+ven,2-123546,Lander,Miranda
+ven,2-123547,Los Salias,Miranda
+ven,2-123548,Paez,Miranda
+ven,2-123549,Paz Castillo,Miranda
+ven,2-123550,Pedro Gual,Miranda
+ven,2-123551,Plaza,Miranda
+ven,2-123552,Simon Bolivar,Miranda
+ven,2-123553,Sucre,Miranda
+ven,2-123554,Urdaneta,Miranda
+ven,2-123555,Zamora,Miranda
+ven,2-123556,Acosta,Monagas
+ven,2-123557,Aguasay,Monagas
+ven,2-123558,Bolivar,Monagas
+ven,2-123559,Caripe,Monagas
+ven,2-123560,Cedeno,Monagas
+ven,2-123561,Ezequiel Zamora,Monagas
+ven,2-123562,Libertador,Monagas
+ven,2-123563,Maturin,Monagas
+ven,2-123564,Piar,Monagas
+ven,2-123565,Punceres,Monagas
+ven,2-123566,Santa Babara,Monagas
+ven,2-123567,Sotillo,Monagas
+ven,2-123568,Uracoa,Monagas
+ven,2-123569,Antolin Del Campo,Nueva Esparta
+ven,2-123570,Arismendi,Nueva Esparta
+ven,2-123571,Diaz,Nueva Esparta
+ven,2-123572,Garcia,Nueva Esparta
+ven,2-123573,Gomez,Nueva Esparta
+ven,2-123574,Macanao,Nueva Esparta
+ven,2-123575,Maneiro,Nueva Esparta
+ven,2-123576,Marcano,Nueva Esparta
+ven,2-123577,Marino,Nueva Esparta
+ven,2-123578,Tubores,Nueva Esparta
+ven,2-123579,Villalba,Nueva Esparta
+ven,2-123580,Agua Blanca,Portuguesa
+ven,2-123581,Araure,Portuguesa
+ven,2-123582,Esteller,Portuguesa
+ven,2-123583,Guanare,Portuguesa
+ven,2-123584,Guanarito,Portuguesa
+ven,2-123585,Monsenor Jose Vicente De Und,Portuguesa
+ven,2-123586,Ospino,Portuguesa
+ven,2-123587,Paez,Portuguesa
+ven,2-123588,Papelon,Portuguesa
+ven,2-123589,San Genaro De Boconoito,Portuguesa
+ven,2-123590,San Rafael De Onoto,Portuguesa
+ven,2-123591,Santa Rosalia,Portuguesa
+ven,2-123592,Sucre,Portuguesa
+ven,2-123593,Turen,Portuguesa
+ven,2-123594,Andres Eloy Blanco,Sucre
+ven,2-123595,Andres Mata,Sucre
+ven,2-123596,Arismendi,Sucre
+ven,2-123597,Benitez,Sucre
+ven,2-123598,Bermudez,Sucre
+ven,2-123599,Bolivar,Sucre
+ven,2-123600,Cajigal,Sucre
+ven,2-123601,Cruz Salmeron Acosta,Sucre
+ven,2-123602,Libertador,Sucre
+ven,2-123603,Marino,Sucre
+ven,2-123604,Mejia,Sucre
+ven,2-123605,Montes,Sucre
+ven,2-123606,Ribero,Sucre
+ven,2-123607,Sucre,Sucre
+ven,2-123608,Valdez,Sucre
+ven,2-123609,Andres Bello,Tachira
+ven,2-123610,Antonio Romulo Costa,Tachira
+ven,2-123611,Ayacucho,Tachira
+ven,2-123612,Bolivar,Tachira
+ven,2-123613,Cardenas,Tachira
+ven,2-123614,Cordoba,Tachira
+ven,2-123615,Fernandez Feo,Tachira
+ven,2-123616,Francisco De Miranda,Tachira
+ven,2-123617,Garcia De Hevia,Tachira
+ven,2-123618,Guasimos,Tachira
+ven,2-123619,Independencia,Tachira
+ven,2-123620,Jauregui,Tachira
+ven,2-123621,Jose Maria Vargas,Tachira
+ven,2-123622,Junin,Tachira
+ven,2-123623,Libertad,Tachira
+ven,2-123624,Libertador,Tachira
+ven,2-123625,Lobatera,Tachira
+ven,2-123626,Michelena,Tachira
+ven,2-123627,Panamericano,Tachira
+ven,2-123628,Pedro Maria Urena,Tachira
+ven,2-123629,Rafael Urdaneta,Tachira
+ven,2-123630,Samuel Dario Maldonado,Tachira
+ven,2-123631,San Cristobal,Tachira
+ven,2-123632,San Judas Tadeo,Tachira
+ven,2-123633,Seboruco,Tachira
+ven,2-123634,Simon Rodriguez,Tachira
+ven,2-123635,Sucre,Tachira
+ven,2-123636,Torbes,Tachira
+ven,2-123637,Uribante,Tachira
+ven,2-123638,Andres Bello,Trujillo
+ven,2-123639,Bocono,Trujillo
+ven,2-123640,Bolivar,Trujillo
+ven,2-123641,Candelaria,Trujillo
+ven,2-123642,Carache,Trujillo
+ven,2-123643,Escuque,Trujillo
+ven,2-123644,Jose Felipe Marquez Canizal,Trujillo
+ven,2-123645,Juan Vicente Campo Elias,Trujillo
+ven,2-123646,La Ceiba,Trujillo
+ven,2-123647,Miranda,Trujillo
+ven,2-123648,Monte Carmelo,Trujillo
+ven,2-123649,Motatan,Trujillo
+ven,2-123650,Pampan,Trujillo
+ven,2-123651,Pampanito,Trujillo
+ven,2-123652,Rafael Rangel,Trujillo
+ven,2-123653,San Rafael De Carvajal,Trujillo
+ven,2-123654,Sucre,Trujillo
+ven,2-123655,Trujillo,Trujillo
+ven,2-123656,Urdaneta,Trujillo
+ven,2-123657,Valera,Trujillo
+ven,2-123658,Aristides Bastidas,Yaracuy
+ven,2-123659,Bolivar,Yaracuy
+ven,2-123660,Bruzual,Yaracuy
+ven,2-123661,Cocorote,Yaracuy
+ven,2-123662,Independencia,Yaracuy
+ven,2-123663,Jose Antonio Paez,Yaracuy
+ven,2-123664,La Trinidad,Yaracuy
+ven,2-123665,Manuel Monge,Yaracuy
+ven,2-123666,Nirgua,Yaracuy
+ven,2-123667,Pena,Yaracuy
+ven,2-123668,San Felipe,Yaracuy
+ven,2-123669,Sucre,Yaracuy
+ven,2-123670,Urachiche,Yaracuy
+ven,2-123671,Veroes,Yaracuy
+ven,2-123672,Almirante Padilla,Zulia
+ven,2-123673,Baralt,Zulia
+ven,2-123674,Cabimas,Zulia
+ven,2-123675,Catatumbo,Zulia
+ven,2-123676,Colon,Zulia
+ven,2-123677,Francisco Javier Pulgar,Zulia
+ven,2-123678,Indigena Bolivariano Guajira,Zulia
+ven,2-123679,Jesus Enrique Lossada,Zulia
+ven,2-123680,Jesus Maria Semprum,Zulia
+ven,2-123681,La Canada De Urdaneta,Zulia
+ven,2-123682,Lagunillas,Zulia
+ven,2-123683,Machiques De Perija,Zulia
+ven,2-123684,Mara,Zulia
+ven,2-123685,Maracaibo,Zulia
+ven,2-123686,Miranda,Zulia
+ven,2-123687,Rosario De Perija,Zulia
+ven,2-123688,San Francisco,Zulia
+ven,2-123689,Santa Rita,Zulia
+ven,2-123690,Simon Bolivar,Zulia
+ven,2-123691,Sucre,Zulia
+ven,2-123692,Valmore Rodriguez,Zulia
 bgd,2-124242,Barguna,Barisal
 bgd,2-124243,Barisal,Barisal
 bgd,2-124244,Bhola,Barisal
@@ -4617,6 +6044,83 @@ khm,2-124742,Ou Reang Ov,Tboung Khmum
 khm,2-124743,Ponhea Kraek,Tboung Khmum
 khm,2-124744,Suong,Tboung Khmum
 khm,2-124745,Tboung Khmum,Tboung Khmum
+npl,2-129970,Bhaktapur,Bagmati
+npl,2-129971,Chitawan,Bagmati
+npl,2-129972,Dhading,Bagmati
+npl,2-129973,Dolakha,Bagmati
+npl,2-129974,Kabhrepalanchok,Bagmati
+npl,2-129975,Kathmandu,Bagmati
+npl,2-129976,Lalitpur,Bagmati
+npl,2-129977,Makawanpur,Bagmati
+npl,2-129978,Nuwakot,Bagmati
+npl,2-129979,Ramechhap,Bagmati
+npl,2-129980,Rasuwa,Bagmati
+npl,2-129981,Sindhuli,Bagmati
+npl,2-129982,Sindhupalchok,Bagmati
+npl,2-129983,Baglung,Gandaki
+npl,2-129984,Gorkha,Gandaki
+npl,2-129985,Kaski,Gandaki
+npl,2-129986,Lamjung,Gandaki
+npl,2-129987,Manang,Gandaki
+npl,2-129988,Mustang,Gandaki
+npl,2-129989,Myagdi,Gandaki
+npl,2-129990,Nawalparasi East,Gandaki
+npl,2-129991,Parbat,Gandaki
+npl,2-129992,Syangja,Gandaki
+npl,2-129993,Tanahu,Gandaki
+npl,2-129994,Dailekh,Karnali
+npl,2-129995,Dolpa,Karnali
+npl,2-129996,Humla,Karnali
+npl,2-129997,Jajarkot,Karnali
+npl,2-129998,Jumla,Karnali
+npl,2-129999,Kalikot,Karnali
+npl,2-130000,Mugu,Karnali
+npl,2-130001,Rukum West,Karnali
+npl,2-130002,Salyan,Karnali
+npl,2-130003,Surkhet,Karnali
+npl,2-130004,Bhojpur,Koshi
+npl,2-130005,Dhankuta,Koshi
+npl,2-130006,Ilam,Koshi
+npl,2-130007,Jhapa,Koshi
+npl,2-130008,Khotang,Koshi
+npl,2-130009,Morang,Koshi
+npl,2-130010,Okhaldhunga,Koshi
+npl,2-130011,Panchthar,Koshi
+npl,2-130012,Sankhuwasabha,Koshi
+npl,2-130013,Solukhumbu,Koshi
+npl,2-130014,Sunsari,Koshi
+npl,2-130015,Taplejung,Koshi
+npl,2-130016,Terhathum,Koshi
+npl,2-130017,Udayapur,Koshi
+npl,2-130018,Arghakhanchi,Lumbini
+npl,2-130019,Banke,Lumbini
+npl,2-130020,Bardiya,Lumbini
+npl,2-130021,Dang,Lumbini
+npl,2-130022,Gulmi,Lumbini
+npl,2-130023,Kapilbastu,Lumbini
+npl,2-130024,Nawalparasi West,Lumbini
+npl,2-130025,Palpa,Lumbini
+npl,2-130026,Pyuthan,Lumbini
+npl,2-130027,Rolpa,Lumbini
+npl,2-130028,Rukum East,Lumbini
+npl,2-130029,Rupandehi,Lumbini
+npl,2-130030,Bara,Madhesh
+npl,2-130031,Dhanusha,Madhesh
+npl,2-130032,Mahottari,Madhesh
+npl,2-130033,Parsa,Madhesh
+npl,2-130034,Rautahat,Madhesh
+npl,2-130035,Saptari,Madhesh
+npl,2-130036,Sarlahi,Madhesh
+npl,2-130037,Siraha,Madhesh
+npl,2-130038,Achham,Sudurpaschim
+npl,2-130039,Baitadi,Sudurpaschim
+npl,2-130040,Bajhang,Sudurpaschim
+npl,2-130041,Bajura,Sudurpaschim
+npl,2-130042,Dadeldhura,Sudurpaschim
+npl,2-130043,Darchula,Sudurpaschim
+npl,2-130044,Doti,Sudurpaschim
+npl,2-130045,Kailali,Sudurpaschim
+npl,2-130046,Kanchanpur,Sudurpaschim
 lka,2-130597,Kandy,Central
 lka,2-130598,Matale,Central
 lka,2-130599,Nuwara Eliya,Central
@@ -4642,6 +6146,933 @@ lka,2-130618,Monaragala,Uva
 lka,2-130619,Colombo,Western
 lka,2-130620,Gampaha,Western
 lka,2-130621,Kalutara,Western
+tha,2-130750,Chanuman,Amnat Charoen
+tha,2-130751,Hua Taphan,Amnat Charoen
+tha,2-130752,Lue Amnat,Amnat Charoen
+tha,2-130753,Mueang Amnat Charoen,Amnat Charoen
+tha,2-130754,Pathum Ratchawongsa,Amnat Charoen
+tha,2-130755,Phana,Amnat Charoen
+tha,2-130756,Senangkhanikhom,Amnat Charoen
+tha,2-130757,Chaiyo,Ang Thong
+tha,2-130758,Mueang Ang Thong,Ang Thong
+tha,2-130759,Pa Mok,Ang Thong
+tha,2-130760,Pho Thong,Ang Thong
+tha,2-130761,Samko,Ang Thong
+tha,2-130762,Sawaeng Ha,Ang Thong
+tha,2-130763,Wiset Chai Chan,Ang Thong
+tha,2-130764,Bang Bon,Bangkok
+tha,2-130765,Bang Kapi,Bangkok
+tha,2-130766,Bang Khae,Bangkok
+tha,2-130767,Bang Khen,Bangkok
+tha,2-130768,Bang Kho Laem,Bangkok
+tha,2-130769,Bang Khun Thian,Bangkok
+tha,2-130770,Bang Na,Bangkok
+tha,2-130771,Bang Phlat,Bangkok
+tha,2-130772,Bang Rak,Bangkok
+tha,2-130773,Bang Sue,Bangkok
+tha,2-130774,Bangkok Noi,Bangkok
+tha,2-130775,Bangkok Yai,Bangkok
+tha,2-130776,Bueng Kum,Bangkok
+tha,2-130777,Chatuchak,Bangkok
+tha,2-130778,Chom Thong,Bangkok
+tha,2-130779,Din Daeng,Bangkok
+tha,2-130780,Don Mueang,Bangkok
+tha,2-130781,Dusit,Bangkok
+tha,2-130782,Huai Khwang,Bangkok
+tha,2-130783,Khan Na Yao,Bangkok
+tha,2-130784,Khlong Sam Wa,Bangkok
+tha,2-130785,Khlong San,Bangkok
+tha,2-130786,Khlong Toei,Bangkok
+tha,2-130787,Lak Si,Bangkok
+tha,2-130788,Lat Krabang,Bangkok
+tha,2-130789,Lat Phrao,Bangkok
+tha,2-130790,Min Buri,Bangkok
+tha,2-130791,Nong Chok,Bangkok
+tha,2-130792,Nong Khaem,Bangkok
+tha,2-130793,Pathum Wan,Bangkok
+tha,2-130794,Phasi Charoen,Bangkok
+tha,2-130795,Phaya Thai,Bangkok
+tha,2-130796,Phra Khanong,Bangkok
+tha,2-130797,Phra Nakhon,Bangkok
+tha,2-130798,Pom Prap Sattru Phai,Bangkok
+tha,2-130799,Prawet,Bangkok
+tha,2-130800,Rat Burana,Bangkok
+tha,2-130801,Ratchathewi,Bangkok
+tha,2-130802,Sai Mai,Bangkok
+tha,2-130803,Samphanthawong,Bangkok
+tha,2-130804,Saphan Sung,Bangkok
+tha,2-130805,Sathon,Bangkok
+tha,2-130806,Suan Luang,Bangkok
+tha,2-130807,Taling Chan,Bangkok
+tha,2-130808,Thawi Watthana,Bangkok
+tha,2-130809,Thon Buri,Bangkok
+tha,2-130810,Thung Khru,Bangkok
+tha,2-130811,Vadhana,Bangkok
+tha,2-130812,Wang Thonglang,Bangkok
+tha,2-130813,Yan Nawa,Bangkok
+tha,2-130814,Bueng Khong Long,Bueng Kan
+tha,2-130815,Bung Khla,Bueng Kan
+tha,2-130816,Mueang Bueng Kan,Bueng Kan
+tha,2-130817,Pak Khat,Bueng Kan
+tha,2-130818,Phon Charoen,Bueng Kan
+tha,2-130819,Seka,Bueng Kan
+tha,2-130820,Si Wilai,Bueng Kan
+tha,2-130821,So Phisai,Bueng Kan
+tha,2-130822,Ban Dan,Buri Ram
+tha,2-130823,Ban Kruat,Buri Ram
+tha,2-130824,Ban Mai Chaiyaphot,Buri Ram
+tha,2-130825,Chaloem Phra Kiat,Buri Ram
+tha,2-130826,Chamni,Buri Ram
+tha,2-130827,Huai Rat,Buri Ram
+tha,2-130828,Khaen Dong,Buri Ram
+tha,2-130829,Khu Mueang,Buri Ram
+tha,2-130830,Krasang,Buri Ram
+tha,2-130831,Lahan Sai,Buri Ram
+tha,2-130832,Lam Plai Mat,Buri Ram
+tha,2-130833,Mueang Buri Ram,Buri Ram
+tha,2-130834,Na Pho,Buri Ram
+tha,2-130835,Nang Rong,Buri Ram
+tha,2-130836,Non Din Daeng,Buri Ram
+tha,2-130837,Non Suwan,Buri Ram
+tha,2-130838,Nong Hong,Buri Ram
+tha,2-130839,Nong Ki,Buri Ram
+tha,2-130840,Pakham,Buri Ram
+tha,2-130841,Phlapphla Chai,Buri Ram
+tha,2-130842,Phutthaisong,Buri Ram
+tha,2-130843,Prakhon Chai,Buri Ram
+tha,2-130844,Satuek,Buri Ram
+tha,2-130845,Ban Pho,Chachoengsao
+tha,2-130846,Bang Khla,Chachoengsao
+tha,2-130847,Bang Nam Priao,Chachoengsao
+tha,2-130848,Bang Pakong,Chachoengsao
+tha,2-130849,Khlong Khuean,Chachoengsao
+tha,2-130850,Mueang Chachoengsao,Chachoengsao
+tha,2-130851,Phanom Sarakham,Chachoengsao
+tha,2-130852,Plaeng Yao,Chachoengsao
+tha,2-130853,Ratchasan,Chachoengsao
+tha,2-130854,Sanam Chai Khet,Chachoengsao
+tha,2-130855,Tha Takiap,Chachoengsao
+tha,2-130856,Hankha,Chai Nat
+tha,2-130857,Manorom,Chai Nat
+tha,2-130858,Mueang Chai Nat,Chai Nat
+tha,2-130859,Noen Kham,Chai Nat
+tha,2-130860,Nong Mamong,Chai Nat
+tha,2-130861,Sankhaburi,Chai Nat
+tha,2-130862,Sapphaya,Chai Nat
+tha,2-130863,Wat Sing,Chai Nat
+tha,2-130864,Bamnet Narong,Chaiyaphum
+tha,2-130865,Ban Khwao,Chaiyaphum
+tha,2-130866,Ban Thaen,Chaiyaphum
+tha,2-130867,Chatturat,Chaiyaphum
+tha,2-130868,Kaeng Khro,Chaiyaphum
+tha,2-130869,Kaset Sombun,Chaiyaphum
+tha,2-130870,Khon San,Chaiyaphum
+tha,2-130871,Khon Sawan,Chaiyaphum
+tha,2-130872,Mueang Chaiyaphum,Chaiyaphum
+tha,2-130873,Noen Sa-Nga,Chaiyaphum
+tha,2-130874,Nong Bua Daeng,Chaiyaphum
+tha,2-130875,Nong Bua Rawe,Chaiyaphum
+tha,2-130876,Phakdi Chumphon,Chaiyaphum
+tha,2-130877,Phu Khiao,Chaiyaphum
+tha,2-130878,Sap Yai,Chaiyaphum
+tha,2-130879,Thep Sathit,Chaiyaphum
+tha,2-130880,Kaeng Hang Maeo,Chanthaburi
+tha,2-130881,Khao Khitchakut,Chanthaburi
+tha,2-130882,Khlung,Chanthaburi
+tha,2-130883,Laem Sing,Chanthaburi
+tha,2-130884,Makham,Chanthaburi
+tha,2-130885,Mueang Chanthaburi,Chanthaburi
+tha,2-130886,Na Yai Am,Chanthaburi
+tha,2-130887,Pong Nam Ron,Chanthaburi
+tha,2-130888,Soi Dao,Chanthaburi
+tha,2-130889,Tha Mai,Chanthaburi
+tha,2-130890,Chai Prakan,Chiang Mai
+tha,2-130891,Chiang Dao,Chiang Mai
+tha,2-130892,Chom Thong,Chiang Mai
+tha,2-130893,Doi Lo,Chiang Mai
+tha,2-130894,Doi Saket,Chiang Mai
+tha,2-130895,Doi Tao,Chiang Mai
+tha,2-130896,Fang,Chiang Mai
+tha,2-130897,Galyani Vadhana,Chiang Mai
+tha,2-130898,Hang Dong,Chiang Mai
+tha,2-130899,Hot,Chiang Mai
+tha,2-130900,Mae Ai,Chiang Mai
+tha,2-130901,Mae Chaem,Chiang Mai
+tha,2-130902,Mae On,Chiang Mai
+tha,2-130903,Mae Rim,Chiang Mai
+tha,2-130904,Mae Taeng,Chiang Mai
+tha,2-130905,Mae Wang,Chiang Mai
+tha,2-130906,Mueang Chiang Mai,Chiang Mai
+tha,2-130907,Omkoi,Chiang Mai
+tha,2-130908,Phrao,Chiang Mai
+tha,2-130909,Samoeng,Chiang Mai
+tha,2-130910,San Kamphaeng,Chiang Mai
+tha,2-130911,San Pa Tong,Chiang Mai
+tha,2-130912,San Sai,Chiang Mai
+tha,2-130913,Saraphi,Chiang Mai
+tha,2-130914,Wiang Haeng,Chiang Mai
+tha,2-130915,Chiang Khong,Chiang Rai
+tha,2-130916,Chiang Saen,Chiang Rai
+tha,2-130917,Doi Luang,Chiang Rai
+tha,2-130918,Khun Tan,Chiang Rai
+tha,2-130919,Mae Chan,Chiang Rai
+tha,2-130920,Mae Fa Luang,Chiang Rai
+tha,2-130921,Mae Lao,Chiang Rai
+tha,2-130922,Mae Sai,Chiang Rai
+tha,2-130923,Mae Suai,Chiang Rai
+tha,2-130924,Mueang Chiang Rai,Chiang Rai
+tha,2-130925,Pa Daet,Chiang Rai
+tha,2-130926,Phan,Chiang Rai
+tha,2-130927,Phaya Mengrai,Chiang Rai
+tha,2-130928,Thoeng,Chiang Rai
+tha,2-130929,Wiang Chai,Chiang Rai
+tha,2-130930,Wiang Chiang Rung,Chiang Rai
+tha,2-130931,Wiang Kaen,Chiang Rai
+tha,2-130932,Wiang Pa Pao,Chiang Rai
+tha,2-130933,Ban Bueng,Chon Buri
+tha,2-130934,Bang Lamung,Chon Buri
+tha,2-130935,Bo Thong,Chon Buri
+tha,2-130936,Ko Chan,Chon Buri
+tha,2-130937,Ko Si Chang,Chon Buri
+tha,2-130938,Mueang Chon Buri,Chon Buri
+tha,2-130939,Nong Yai,Chon Buri
+tha,2-130940,Phan Thong,Chon Buri
+tha,2-130941,Phanat Nikhom,Chon Buri
+tha,2-130942,Sattahip,Chon Buri
+tha,2-130943,Si Racha,Chon Buri
+tha,2-130944,Lamae,Chumphon
+tha,2-130945,Lang Suan,Chumphon
+tha,2-130946,Mueang Chumphon,Chumphon
+tha,2-130947,Pathio,Chumphon
+tha,2-130948,Phato,Chumphon
+tha,2-130949,Sawi,Chumphon
+tha,2-130950,Tha Sae,Chumphon
+tha,2-130951,Thung Tako,Chumphon
+tha,2-130952,Don Chan,Kalasin
+tha,2-130953,Huai Mek,Kalasin
+tha,2-130954,Huai Phueng,Kalasin
+tha,2-130955,Kamalasai,Kalasin
+tha,2-130956,Kham Muang,Kalasin
+tha,2-130957,Khao Wong,Kalasin
+tha,2-130958,Khong Chai,Kalasin
+tha,2-130959,Kuchinarai,Kalasin
+tha,2-130960,Mueang Kalasin,Kalasin
+tha,2-130961,Na Khu,Kalasin
+tha,2-130962,Na Mon,Kalasin
+tha,2-130963,Nong Kung Si,Kalasin
+tha,2-130964,Rong Kham,Kalasin
+tha,2-130965,Sahatsakhan,Kalasin
+tha,2-130966,Sam Chai,Kalasin
+tha,2-130967,Somdet,Kalasin
+tha,2-130968,Tha Khantho,Kalasin
+tha,2-130969,Yang Talat,Kalasin
+tha,2-130970,Bueng Samakkhi,Kamphaeng Phet
+tha,2-130971,Khanu Woralaksaburi,Kamphaeng Phet
+tha,2-130972,Khlong Khlung,Kamphaeng Phet
+tha,2-130973,Khlong Lan,Kamphaeng Phet
+tha,2-130974,Kosamphi Nakhon,Kamphaeng Phet
+tha,2-130975,Lan Krabue,Kamphaeng Phet
+tha,2-130976,Mueang Kamphaeng Phet,Kamphaeng Phet
+tha,2-130977,Pang Sila Thong,Kamphaeng Phet
+tha,2-130978,Phran Kratai,Kamphaeng Phet
+tha,2-130979,Sai Ngam,Kamphaeng Phet
+tha,2-130980,Sai Thong Watthana,Kamphaeng Phet
+tha,2-130981,Bo Phloi,Kanchanaburi
+tha,2-130982,Dan Makham Tia,Kanchanaburi
+tha,2-130983,Huai Krachao,Kanchanaburi
+tha,2-130984,Lao Khwan,Kanchanaburi
+tha,2-130985,Mueang Kanchanaburi,Kanchanaburi
+tha,2-130986,Nong Prue,Kanchanaburi
+tha,2-130987,Phanom Thuan,Kanchanaburi
+tha,2-130988,Sai Yok,Kanchanaburi
+tha,2-130989,Sangkhla Buri,Kanchanaburi
+tha,2-130990,Si Sawat,Kanchanaburi
+tha,2-130991,Tha Maka,Kanchanaburi
+tha,2-130992,Tha Muang,Kanchanaburi
+tha,2-130993,Thong Pha Phum,Kanchanaburi
+tha,2-130994,Ban Fang,Khon Kaen
+tha,2-130995,Ban Haet,Khon Kaen
+tha,2-130996,Ban Phai,Khon Kaen
+tha,2-130997,Chonnabot,Khon Kaen
+tha,2-130998,Chum Phae,Khon Kaen
+tha,2-130999,Khao Suan Kwang,Khon Kaen
+tha,2-131000,Khok Pho Chai,Khon Kaen
+tha,2-131001,Kranuan,Khon Kaen
+tha,2-131002,Mancha Khiri,Khon Kaen
+tha,2-131003,Mueang Khon Kaen,Khon Kaen
+tha,2-131004,Nam Phong,Khon Kaen
+tha,2-131005,Non Sila,Khon Kaen
+tha,2-131006,Nong Na Kham,Khon Kaen
+tha,2-131007,Nong Ruea,Khon Kaen
+tha,2-131008,Nong Song Hong,Khon Kaen
+tha,2-131009,Phon,Khon Kaen
+tha,2-131010,Phra Yuen,Khon Kaen
+tha,2-131011,Phu Pha Man,Khon Kaen
+tha,2-131012,Phu Wiang,Khon Kaen
+tha,2-131013,Pueai Noi,Khon Kaen
+tha,2-131014,Sam Sung,Khon Kaen
+tha,2-131015,Si Chomphu,Khon Kaen
+tha,2-131016,Ubolratana,Khon Kaen
+tha,2-131017,Waeng Noi,Khon Kaen
+tha,2-131018,Waeng Yai,Khon Kaen
+tha,2-131020,Ao Luek,Krabi
+tha,2-131021,Khao Phanom,Krabi
+tha,2-131022,Khlong Thom,Krabi
+tha,2-131023,Ko Lanta,Krabi
+tha,2-131024,Lam Thap,Krabi
+tha,2-131025,Mueang Krabi,Krabi
+tha,2-131026,Nuea Khlong,Krabi
+tha,2-131027,Plai Phraya,Krabi
+tha,2-131028,Chae Hom,Lampang
+tha,2-131029,Hang Chat,Lampang
+tha,2-131030,Ko Kha,Lampang
+tha,2-131031,Mae Mo,Lampang
+tha,2-131032,Mae Phrik,Lampang
+tha,2-131033,Mae Tha,Lampang
+tha,2-131034,Mueang Lampang,Lampang
+tha,2-131035,Mueang Pan,Lampang
+tha,2-131036,Ngao,Lampang
+tha,2-131037,Soem Ngam,Lampang
+tha,2-131038,Sop Prap,Lampang
+tha,2-131039,Thoen,Lampang
+tha,2-131040,Wang Nuea,Lampang
+tha,2-131041,Ban Hong,Lamphun
+tha,2-131042,Ban Thi,Lamphun
+tha,2-131043,Li,Lamphun
+tha,2-131044,Mae Tha,Lamphun
+tha,2-131045,Mueang Lamphun,Lamphun
+tha,2-131046,Pa Sang,Lamphun
+tha,2-131047,Thung Hua Chang,Lamphun
+tha,2-131048,Wiang Nong Long,Lamphun
+tha,2-131049,Chiang Khan,Loei
+tha,2-131050,Dan Sai,Loei
+tha,2-131051,Erawan,Loei
+tha,2-131052,Mueang Loei,Loei
+tha,2-131053,Na Duang,Loei
+tha,2-131054,Na Haeo,Loei
+tha,2-131055,Nong Hin,Loei
+tha,2-131056,Pak Chom,Loei
+tha,2-131057,Pha Khao,Loei
+tha,2-131058,Phu Kradueng,Loei
+tha,2-131059,Phu Luang,Loei
+tha,2-131060,Phu Ruea,Loei
+tha,2-131061,Tha Li,Loei
+tha,2-131062,Wang Saphung,Loei
+tha,2-131063,Ban Mi,Lop Buri
+tha,2-131064,Chai Badan,Lop Buri
+tha,2-131065,Khok Charoen,Lop Buri
+tha,2-131066,Khok Samrong,Lop Buri
+tha,2-131067,Lam Sonthi,Lop Buri
+tha,2-131068,Mueang Lop Buri,Lop Buri
+tha,2-131069,Nong Muang,Lop Buri
+tha,2-131070,Phatthana Nikhom,Lop Buri
+tha,2-131071,Sa Bot,Lop Buri
+tha,2-131072,Tha Luang,Lop Buri
+tha,2-131073,Tha Wung,Lop Buri
+tha,2-131074,Khun Yuam,Mae Hong Son
+tha,2-131075,Mae La Noi,Mae Hong Son
+tha,2-131076,Mae Sariang,Mae Hong Son
+tha,2-131077,Mueang Mae Hong Son,Mae Hong Son
+tha,2-131078,Pai,Mae Hong Son
+tha,2-131079,Pang Mapha,Mae Hong Son
+tha,2-131080,Sop Moei,Mae Hong Son
+tha,2-131081,Borabue,Maha Sarakham
+tha,2-131082,Chiang Yuen,Maha Sarakham
+tha,2-131083,Chuen Chom,Maha Sarakham
+tha,2-131084,Kae Dam,Maha Sarakham
+tha,2-131085,Kantharawichai,Maha Sarakham
+tha,2-131086,Kosum Phisai,Maha Sarakham
+tha,2-131087,Kut Rang,Maha Sarakham
+tha,2-131088,Mueang Maha Sarakham,Maha Sarakham
+tha,2-131089,Na Chueak,Maha Sarakham
+tha,2-131090,Na Dun,Maha Sarakham
+tha,2-131091,Phayakkhaphum Phisai,Maha Sarakham
+tha,2-131092,Wapi Pathum,Maha Sarakham
+tha,2-131093,Yang Sisurat,Maha Sarakham
+tha,2-131094,Don Tan,Mukdahan
+tha,2-131095,Dong Luang,Mukdahan
+tha,2-131096,Khamcha-I,Mukdahan
+tha,2-131097,Mueang Mukdahan,Mukdahan
+tha,2-131098,Nikhom Kham Soi,Mukdahan
+tha,2-131099,Nong Sung,Mukdahan
+tha,2-131100,Wan Yai,Mukdahan
+tha,2-131101,Ban Na,Nakhon Nayok
+tha,2-131102,Mueang Nakhon Nayok,Nakhon Nayok
+tha,2-131103,Ongkharak,Nakhon Nayok
+tha,2-131104,Pak Phli,Nakhon Nayok
+tha,2-131105,Bang Len,Nakhon Pathom
+tha,2-131106,Don Tum,Nakhon Pathom
+tha,2-131107,Kamphaeng Saen,Nakhon Pathom
+tha,2-131108,Mueang Nakhon Pathom,Nakhon Pathom
+tha,2-131109,Nakhon Chai Si,Nakhon Pathom
+tha,2-131110,Phutthamonthon,Nakhon Pathom
+tha,2-131111,Sam Phran,Nakhon Pathom
+tha,2-131112,Ban Phaeng,Nakhon Phanom
+tha,2-131113,Mueang Nakhon Phanom,Nakhon Phanom
+tha,2-131114,Na Kae,Nakhon Phanom
+tha,2-131115,Na Thom,Nakhon Phanom
+tha,2-131116,Na Wa,Nakhon Phanom
+tha,2-131117,Phon Sawan,Nakhon Phanom
+tha,2-131118,Pla Pak,Nakhon Phanom
+tha,2-131119,Renu Nakhon,Nakhon Phanom
+tha,2-131120,Si Songkhram,Nakhon Phanom
+tha,2-131121,Tha Uthen,Nakhon Phanom
+tha,2-131122,That Phanom,Nakhon Phanom
+tha,2-131123,Wang Yang,Nakhon Phanom
+tha,2-131124,Ban Lueam,Nakhon Ratchasima
+tha,2-131125,Bua Lai,Nakhon Ratchasima
+tha,2-131126,Bua Yai,Nakhon Ratchasima
+tha,2-131127,Chakkarat,Nakhon Ratchasima
+tha,2-131128,Chaloem Phra Kiat,Nakhon Ratchasima
+tha,2-131129,Chok Chai,Nakhon Ratchasima
+tha,2-131130,Chum Phuang,Nakhon Ratchasima
+tha,2-131131,Dan Khun Thot,Nakhon Ratchasima
+tha,2-131132,Huai Thalaeng,Nakhon Ratchasima
+tha,2-131133,Kaeng Sanam Nang,Nakhon Ratchasima
+tha,2-131134,Kham Sakaesaeng,Nakhon Ratchasima
+tha,2-131135,Kham Thale So,Nakhon Ratchasima
+tha,2-131136,Khon Buri,Nakhon Ratchasima
+tha,2-131137,Khong,Nakhon Ratchasima
+tha,2-131138,Lam Thamenchai,Nakhon Ratchasima
+tha,2-131139,Mueang Nakhon Ratchasima,Nakhon Ratchasima
+tha,2-131140,Mueang Yang,Nakhon Ratchasima
+tha,2-131141,Non Daeng,Nakhon Ratchasima
+tha,2-131142,Non Sung,Nakhon Ratchasima
+tha,2-131143,Non Thai,Nakhon Ratchasima
+tha,2-131144,Nong Bun Mak,Nakhon Ratchasima
+tha,2-131145,Pak Chong,Nakhon Ratchasima
+tha,2-131146,Pak Thong Chai,Nakhon Ratchasima
+tha,2-131147,Phimai,Nakhon Ratchasima
+tha,2-131148,Phra Thong Kham,Nakhon Ratchasima
+tha,2-131149,Prathai,Nakhon Ratchasima
+tha,2-131150,Sida,Nakhon Ratchasima
+tha,2-131151,Sikhio,Nakhon Ratchasima
+tha,2-131152,Soeng Sang,Nakhon Ratchasima
+tha,2-131153,Sung Noen,Nakhon Ratchasima
+tha,2-131154,Thepharak,Nakhon Ratchasima
+tha,2-131155,Wang Nam Khiao,Nakhon Ratchasima
+tha,2-131156,Banphot Phisai,Nakhon Sawan
+tha,2-131157,Chum Saeng,Nakhon Sawan
+tha,2-131158,Chum Ta Bong,Nakhon Sawan
+tha,2-131159,Kao Liao,Nakhon Sawan
+tha,2-131160,Krok Phra,Nakhon Sawan
+tha,2-131161,Lat Yao,Nakhon Sawan
+tha,2-131162,Mae Poen,Nakhon Sawan
+tha,2-131163,Mae Wong,Nakhon Sawan
+tha,2-131164,Mueang Nakhon Sawan,Nakhon Sawan
+tha,2-131165,Nong Bua,Nakhon Sawan
+tha,2-131166,Phaisali,Nakhon Sawan
+tha,2-131167,Phayuha Khiri,Nakhon Sawan
+tha,2-131168,Tak Fa,Nakhon Sawan
+tha,2-131169,Takhli,Nakhon Sawan
+tha,2-131170,Tha Tako,Nakhon Sawan
+tha,2-131171,Bang Khan,Nakhon Si Thammarat
+tha,2-131172,Cha-Uat,Nakhon Si Thammarat
+tha,2-131173,Chaloem Phra Kiat,Nakhon Si Thammarat
+tha,2-131174,Chang Klang,Nakhon Si Thammarat
+tha,2-131175,Chawang,Nakhon Si Thammarat
+tha,2-131176,Chian Yai,Nakhon Si Thammarat
+tha,2-131177,Chulabhorn,Nakhon Si Thammarat
+tha,2-131178,Hua Sai,Nakhon Si Thammarat
+tha,2-131179,Khanom,Nakhon Si Thammarat
+tha,2-131180,Lan Saka,Nakhon Si Thammarat
+tha,2-131181,Mueang Nakhon Si Thammarat,Nakhon Si Thammarat
+tha,2-131182,Na Bon,Nakhon Si Thammarat
+tha,2-131183,Nopphitam,Nakhon Si Thammarat
+tha,2-131184,Pak Phanang,Nakhon Si Thammarat
+tha,2-131185,Phipun,Nakhon Si Thammarat
+tha,2-131186,Phra Phrom,Nakhon Si Thammarat
+tha,2-131187,Phrom Khiri,Nakhon Si Thammarat
+tha,2-131188,Ron Phibun,Nakhon Si Thammarat
+tha,2-131189,Sichon,Nakhon Si Thammarat
+tha,2-131190,Tha Sala,Nakhon Si Thammarat
+tha,2-131191,Tham Phannara,Nakhon Si Thammarat
+tha,2-131192,Thung Song,Nakhon Si Thammarat
+tha,2-131193,Thung Yai,Nakhon Si Thammarat
+tha,2-131194,Ban Luang,Nan
+tha,2-131195,Bo Kluea,Nan
+tha,2-131196,Chaloem Phra Kiat,Nan
+tha,2-131197,Chiang Klang,Nan
+tha,2-131198,Mae Charim,Nan
+tha,2-131199,Mueang Nan,Nan
+tha,2-131200,Na Muen,Nan
+tha,2-131201,Na Noi,Nan
+tha,2-131202,Phu Phiang,Nan
+tha,2-131203,Pua,Nan
+tha,2-131204,Santi Suk,Nan
+tha,2-131205,Song Khwae,Nan
+tha,2-131206,Tha Wang Pha,Nan
+tha,2-131207,Thung Chang,Nan
+tha,2-131208,Wiang Sa,Nan
+tha,2-131209,Bacho,Narathiwat
+tha,2-131210,Chanae,Narathiwat
+tha,2-131211,Cho-Airong,Narathiwat
+tha,2-131212,Mueang Narathiwat,Narathiwat
+tha,2-131213,Ra-Ngae,Narathiwat
+tha,2-131214,Rueso,Narathiwat
+tha,2-131215,Si Sakhon,Narathiwat
+tha,2-131216,Su-Ngai Kolok,Narathiwat
+tha,2-131217,Su-Ngai Padi,Narathiwat
+tha,2-131218,Sukhirin,Narathiwat
+tha,2-131219,Tak Bai,Narathiwat
+tha,2-131220,Waeng,Narathiwat
+tha,2-131221,Yi-Ngo,Narathiwat
+tha,2-131222,Mueang Nong Bua Lam Phu,Nong Bua Lam Phu
+tha,2-131223,Na Klang,Nong Bua Lam Phu
+tha,2-131224,Na Wang,Nong Bua Lam Phu
+tha,2-131225,Non Sang,Nong Bua Lam Phu
+tha,2-131226,Si Bun Rueang,Nong Bua Lam Phu
+tha,2-131227,Suwannakhuha,Nong Bua Lam Phu
+tha,2-131228,Fao Rai,Nong Khai
+tha,2-131229,Mueang Nong Khai,Nong Khai
+tha,2-131230,Pho Tak,Nong Khai
+tha,2-131231,Phon Phisai,Nong Khai
+tha,2-131232,Rattanawapi,Nong Khai
+tha,2-131233,Sakhrai,Nong Khai
+tha,2-131234,Sangkhom,Nong Khai
+tha,2-131235,Si Chiang Mai,Nong Khai
+tha,2-131236,Tha Bo,Nong Khai
+tha,2-131237,Bang Bua Thong,Nonthaburi
+tha,2-131238,Bang Kruai,Nonthaburi
+tha,2-131239,Bang Yai,Nonthaburi
+tha,2-131240,Mueang Nonthaburi,Nonthaburi
+tha,2-131241,Pak Kret,Nonthaburi
+tha,2-131242,Sai Noi,Nonthaburi
+tha,2-131243,Khlong Luang,Pathum Thani
+tha,2-131244,Lam Luk Ka,Pathum Thani
+tha,2-131245,Lat Lum Kaeo,Pathum Thani
+tha,2-131246,Mueang Pathum Thani,Pathum Thani
+tha,2-131247,Nong Suea,Pathum Thani
+tha,2-131248,Sam Khok,Pathum Thani
+tha,2-131249,Thanyaburi,Pathum Thani
+tha,2-131250,Kapho,Pattani
+tha,2-131251,Khok Pho,Pattani
+tha,2-131252,Mae Lan,Pattani
+tha,2-131253,Mai Kaen,Pattani
+tha,2-131254,Mayo,Pattani
+tha,2-131255,Mueang Pattani,Pattani
+tha,2-131256,Nong Chik,Pattani
+tha,2-131257,Panare,Pattani
+tha,2-131258,Sai Buri,Pattani
+tha,2-131259,Thung Yang Daeng,Pattani
+tha,2-131260,Yarang,Pattani
+tha,2-131261,Yaring,Pattani
+tha,2-131262,Kapong,Phangnga
+tha,2-131263,Khura Buri,Phangnga
+tha,2-131264,Ko Yao,Phangnga
+tha,2-131265,Mueang Phangnga,Phangnga
+tha,2-131266,Takua Pa,Phangnga
+tha,2-131267,Takua Thung,Phangnga
+tha,2-131268,Thai Mueang,Phangnga
+tha,2-131269,Thap Put,Phangnga
+tha,2-131270,Bang Kaeo,Phatthalung
+tha,2-131271,Khao Chaison,Phatthalung
+tha,2-131272,Khuan Khanun,Phatthalung
+tha,2-131273,Kong Ra,Phatthalung
+tha,2-131274,Mueang Phatthalung,Phatthalung
+tha,2-131275,Pa Bon,Phatthalung
+tha,2-131276,Pa Phayom,Phatthalung
+tha,2-131277,Pak Phayun,Phatthalung
+tha,2-131278,Si Banphot,Phatthalung
+tha,2-131279,Srinagarindra,Phatthalung
+tha,2-131280,Tamot,Phatthalung
+tha,2-131281,Chiang Kham,Phayao
+tha,2-131282,Chiang Muan,Phayao
+tha,2-131283,Chun,Phayao
+tha,2-131284,Dok Khamtai,Phayao
+tha,2-131285,Mae Chai,Phayao
+tha,2-131286,Mueang Phayao,Phayao
+tha,2-131287,Phu Kamyao,Phayao
+tha,2-131288,Phu Sang,Phayao
+tha,2-131289,Pong,Phayao
+tha,2-131290,Bueng Sam Phan,Phetchabun
+tha,2-131291,Chon Daen,Phetchabun
+tha,2-131292,Khao Kho,Phetchabun
+tha,2-131293,Lom Kao,Phetchabun
+tha,2-131294,Lom Sak,Phetchabun
+tha,2-131295,Mueang Phetchabun,Phetchabun
+tha,2-131296,Nam Nao,Phetchabun
+tha,2-131297,Nong Phai,Phetchabun
+tha,2-131298,Si Thep,Phetchabun
+tha,2-131299,Wang Pong,Phetchabun
+tha,2-131300,Wichian Buri,Phetchabun
+tha,2-131301,Ban Laem,Phetchaburi
+tha,2-131302,Ban Lat,Phetchaburi
+tha,2-131303,Cha-Am,Phetchaburi
+tha,2-131304,Kaeng Krachan,Phetchaburi
+tha,2-131305,Khao Yoi,Phetchaburi
+tha,2-131306,Mueang Phetchaburi,Phetchaburi
+tha,2-131307,Nong Ya Plong,Phetchaburi
+tha,2-131308,Tha Yang,Phetchaburi
+tha,2-131309,Bang Mun Nak,Phichit
+tha,2-131310,Bueng Na Rang,Phichit
+tha,2-131311,Dong Charoen,Phichit
+tha,2-131312,Mueang Phichit,Phichit
+tha,2-131313,Pho Prathap Chang,Phichit
+tha,2-131314,Pho Thale,Phichit
+tha,2-131315,Sak Lek,Phichit
+tha,2-131316,Sam Ngam,Phichit
+tha,2-131317,Tap Khlo,Phichit
+tha,2-131318,Taphan Hin,Phichit
+tha,2-131319,Wachirabarami,Phichit
+tha,2-131320,Wang Sai Phun,Phichit
+tha,2-131321,Bang Krathum,Phitsanulok
+tha,2-131322,Bang Rakam,Phitsanulok
+tha,2-131323,Chat Trakan,Phitsanulok
+tha,2-131324,Mueang Phitsanulok,Phitsanulok
+tha,2-131325,Nakhon Thai,Phitsanulok
+tha,2-131326,Noen Maprang,Phitsanulok
+tha,2-131327,Phrom Phiram,Phitsanulok
+tha,2-131328,Wang Thong,Phitsanulok
+tha,2-131329,Wat Bot,Phitsanulok
+tha,2-131330,Ban Phraek,Phra Nakhon Si Ayutthaya
+tha,2-131331,Bang Ban,Phra Nakhon Si Ayutthaya
+tha,2-131332,Bang Pa-In,Phra Nakhon Si Ayutthaya
+tha,2-131333,Bang Pahan,Phra Nakhon Si Ayutthaya
+tha,2-131334,Bang Sai,Phra Nakhon Si Ayutthaya
+tha,2-131335,Bangsai,Phra Nakhon Si Ayutthaya
+tha,2-131336,Lat Bua Luang,Phra Nakhon Si Ayutthaya
+tha,2-131337,Maha Rat,Phra Nakhon Si Ayutthaya
+tha,2-131338,Nakhon Luang,Phra Nakhon Si Ayutthaya
+tha,2-131339,Phachi,Phra Nakhon Si Ayutthaya
+tha,2-131340,Phak Hai,Phra Nakhon Si Ayutthaya
+tha,2-131341,Phra Nakhon Si Ayutthaya,Phra Nakhon Si Ayutthaya
+tha,2-131342,Sena,Phra Nakhon Si Ayutthaya
+tha,2-131343,Tha Ruea,Phra Nakhon Si Ayutthaya
+tha,2-131344,Uthai,Phra Nakhon Si Ayutthaya
+tha,2-131345,Wang Noi,Phra Nakhon Si Ayutthaya
+tha,2-131346,Den Chai,Phrae
+tha,2-131347,Long,Phrae
+tha,2-131348,Mueang Phrae,Phrae
+tha,2-131349,Nong Muang Khai,Phrae
+tha,2-131350,Rong Kwang,Phrae
+tha,2-131351,Song,Phrae
+tha,2-131352,Sung Men,Phrae
+tha,2-131353,Wang Chin,Phrae
+tha,2-131354,Kathu,Phuket
+tha,2-131355,Mueang Phuket,Phuket
+tha,2-131356,Thalang,Phuket
+tha,2-131357,Ban Sang,Prachin Buri
+tha,2-131358,Kabin Buri,Prachin Buri
+tha,2-131359,Mueang Prachin Buri,Prachin Buri
+tha,2-131360,Na Di,Prachin Buri
+tha,2-131361,Prachantakham,Prachin Buri
+tha,2-131362,Si Maha Phot,Prachin Buri
+tha,2-131363,Si Mahosot,Prachin Buri
+tha,2-131364,Bang Saphan,Prachuap Khiri Khan
+tha,2-131365,Bang Saphan Noi,Prachuap Khiri Khan
+tha,2-131366,Hua Hin,Prachuap Khiri Khan
+tha,2-131367,Kui Buri,Prachuap Khiri Khan
+tha,2-131368,Mueang Prachuap Khiri Khan,Prachuap Khiri Khan
+tha,2-131369,Pran Buri,Prachuap Khiri Khan
+tha,2-131370,Sam Roi Yot,Prachuap Khiri Khan
+tha,2-131371,Thap Sakae,Prachuap Khiri Khan
+tha,2-131372,Kapoe,Ranong
+tha,2-131373,Kra Buri,Ranong
+tha,2-131374,La-Un,Ranong
+tha,2-131375,Mueang Ranong,Ranong
+tha,2-131376,Suk Samran,Ranong
+tha,2-131377,Ban Kha,Ratchaburi
+tha,2-131378,Ban Pong,Ratchaburi
+tha,2-131379,Bang Phae,Ratchaburi
+tha,2-131380,Chom Bueng,Ratchaburi
+tha,2-131381,Damnoen Saduak,Ratchaburi
+tha,2-131382,Mueang Ratchaburi,Ratchaburi
+tha,2-131383,Pak Tho,Ratchaburi
+tha,2-131384,Photharam,Ratchaburi
+tha,2-131385,Suan Phueng,Ratchaburi
+tha,2-131386,Wat Phleng,Ratchaburi
+tha,2-131387,Ban Chang,Rayong
+tha,2-131388,Ban Khai,Rayong
+tha,2-131389,Khao Chamao,Rayong
+tha,2-131390,Klaeng,Rayong
+tha,2-131391,Mueang Rayong,Rayong
+tha,2-131392,Nikhom Phatthana,Rayong
+tha,2-131393,Pluak Daeng,Rayong
+tha,2-131394,Wang Chan,Rayong
+tha,2-131395,At Samat,Roi Et
+tha,2-131396,Changhan,Roi Et
+tha,2-131397,Chaturaphak Phiman,Roi Et
+tha,2-131398,Chiang Khwan,Roi Et
+tha,2-131399,Kaset Wisai,Roi Et
+tha,2-131400,Moei Wadi,Roi Et
+tha,2-131401,Mueang Roi Et,Roi Et
+tha,2-131402,Mueang Suang,Roi Et
+tha,2-131403,Nong Hi,Roi Et
+tha,2-131404,Nong Phok,Roi Et
+tha,2-131405,Pathum Rat,Roi Et
+tha,2-131406,Phanom Phrai,Roi Et
+tha,2-131407,Pho Chai,Roi Et
+tha,2-131408,Phon Sai,Roi Et
+tha,2-131409,Phon Thong,Roi Et
+tha,2-131410,Selaphum,Roi Et
+tha,2-131411,Si Somdet,Roi Et
+tha,2-131412,Suwannaphum,Roi Et
+tha,2-131413,Thawat Buri,Roi Et
+tha,2-131414,Thung Khao Luang,Roi Et
+tha,2-131415,Aranyaprathet,Sa Kaeo
+tha,2-131416,Khao Chakan,Sa Kaeo
+tha,2-131417,Khlong Hat,Sa Kaeo
+tha,2-131418,Khok Sung,Sa Kaeo
+tha,2-131419,Mueang Sa Kaeo,Sa Kaeo
+tha,2-131420,Ta Phraya,Sa Kaeo
+tha,2-131421,Wang Nam Yen,Sa Kaeo
+tha,2-131422,Wang Sombun,Sa Kaeo
+tha,2-131423,Watthana Nakhon,Sa Kaeo
+tha,2-131424,Akat Amnuai,Sakon Nakhon
+tha,2-131425,Ban Muang,Sakon Nakhon
+tha,2-131426,Charoen Sin,Sakon Nakhon
+tha,2-131427,Kham Ta Kla,Sakon Nakhon
+tha,2-131428,Khok Si Suphan,Sakon Nakhon
+tha,2-131429,Kusuman,Sakon Nakhon
+tha,2-131430,Kut Bak,Sakon Nakhon
+tha,2-131431,Mueang Sakon Nakhon,Sakon Nakhon
+tha,2-131432,Nikhom Nam Un,Sakon Nakhon
+tha,2-131433,Phang Khon,Sakon Nakhon
+tha,2-131434,Phanna Nikhom,Sakon Nakhon
+tha,2-131435,Phon Na Kaeo,Sakon Nakhon
+tha,2-131436,Phu Phan,Sakon Nakhon
+tha,2-131437,Sawang Daen Din,Sakon Nakhon
+tha,2-131438,Song Dao,Sakon Nakhon
+tha,2-131439,Tao Ngoi,Sakon Nakhon
+tha,2-131440,Wanon Niwat,Sakon Nakhon
+tha,2-131441,Waritchaphum,Sakon Nakhon
+tha,2-131442,Bang Bo,Samut Prakan
+tha,2-131443,Bang Phli,Samut Prakan
+tha,2-131444,Bang Sao Thong,Samut Prakan
+tha,2-131445,Mueang Samut Prakan,Samut Prakan
+tha,2-131446,Phra Pradaeng,Samut Prakan
+tha,2-131447,Phra Samut Chedi,Samut Prakan
+tha,2-131448,Ban Phaeo,Samut Sakhon
+tha,2-131449,Krathum Baen,Samut Sakhon
+tha,2-131450,Mueang Samut Sakhon,Samut Sakhon
+tha,2-131451,Amphawa,Samut Songkhram
+tha,2-131452,Bang Khonthi,Samut Songkhram
+tha,2-131453,Mueang Samut Songkhram,Samut Songkhram
+tha,2-131454,Ban Mo,Saraburi
+tha,2-131455,Chaloem Phra Kiat,Saraburi
+tha,2-131456,Don Phut,Saraburi
+tha,2-131457,Kaeng Khoi,Saraburi
+tha,2-131458,Muak Lek,Saraburi
+tha,2-131459,Mueang Saraburi,Saraburi
+tha,2-131460,Nong Don,Saraburi
+tha,2-131461,Nong Khae,Saraburi
+tha,2-131462,Nong Saeng,Saraburi
+tha,2-131463,Phra Phutthabat,Saraburi
+tha,2-131464,Sao Hai,Saraburi
+tha,2-131465,Wang Muang,Saraburi
+tha,2-131466,Wihan Daeng,Saraburi
+tha,2-131467,Khuan Don,Satun
+tha,2-131468,Khuan Kalong,Satun
+tha,2-131469,La-Ngu,Satun
+tha,2-131470,Manang,Satun
+tha,2-131471,Mueang Satun,Satun
+tha,2-131472,Tha Phae,Satun
+tha,2-131473,Thung Wa,Satun
+tha,2-131474,Benchalak,Si Sa Ket
+tha,2-131475,Bueng Bun,Si Sa Ket
+tha,2-131476,Huai Thap Than,Si Sa Ket
+tha,2-131477,Kantharalak,Si Sa Ket
+tha,2-131478,Kanthararom,Si Sa Ket
+tha,2-131479,Khukhan,Si Sa Ket
+tha,2-131480,Khun Han,Si Sa Ket
+tha,2-131481,Mueang Chan,Si Sa Ket
+tha,2-131482,Mueang Si Sa Ket,Si Sa Ket
+tha,2-131483,Nam Kliang,Si Sa Ket
+tha,2-131484,Non Khun,Si Sa Ket
+tha,2-131485,Phayu,Si Sa Ket
+tha,2-131486,Pho Si Suwan,Si Sa Ket
+tha,2-131487,Phrai Bueng,Si Sa Ket
+tha,2-131488,Phu Sing,Si Sa Ket
+tha,2-131489,Prang Ku,Si Sa Ket
+tha,2-131490,Rasi Salai,Si Sa Ket
+tha,2-131491,Si Rattana,Si Sa Ket
+tha,2-131492,Sila Lat,Si Sa Ket
+tha,2-131493,Uthumphon Phisai,Si Sa Ket
+tha,2-131494,Wang Hin,Si Sa Ket
+tha,2-131495,Yang Chum Noi,Si Sa Ket
+tha,2-131496,Bang Rachan,Sing Buri
+tha,2-131497,In Buri,Sing Buri
+tha,2-131498,Khai Bang Rachan,Sing Buri
+tha,2-131499,Mueang Sing Buri,Sing Buri
+tha,2-131500,Phrom Buri,Sing Buri
+tha,2-131501,Tha Chang,Sing Buri
+tha,2-131502,Bang Klam,Songkhla
+tha,2-131503,Chana,Songkhla
+tha,2-131504,Hat Yai,Songkhla
+tha,2-131505,Khlong Hoi Khong,Songkhla
+tha,2-131506,Khuan Niang,Songkhla
+tha,2-131507,Krasae Sin,Songkhla
+tha,2-131508,Mueang Songkhla,Songkhla
+tha,2-131509,Na Mom,Songkhla
+tha,2-131510,Na Thawi,Songkhla
+tha,2-131511,Ranot,Songkhla
+tha,2-131512,Rattaphum,Songkhla
+tha,2-131513,Saba Yoi,Songkhla
+tha,2-131514,Sadao,Songkhla
+tha,2-131515,Sathing Phra,Songkhla
+tha,2-131516,Singhanakhon,Songkhla
+tha,2-131517,Thepha,Songkhla
+tha,2-131518,Ban Dan Lan Hoi,Sukhothai
+tha,2-131519,Khiri Mat,Sukhothai
+tha,2-131520,Kong Krailat,Sukhothai
+tha,2-131521,Mueang Sukhothai,Sukhothai
+tha,2-131522,Sawankhalok,Sukhothai
+tha,2-131523,Si Nakhon,Sukhothai
+tha,2-131524,Si Samrong,Sukhothai
+tha,2-131525,Si Satchanalai,Sukhothai
+tha,2-131526,Thung Saliam,Sukhothai
+tha,2-131527,Bang Pla Ma,Suphan Buri
+tha,2-131528,Dan Chang,Suphan Buri
+tha,2-131529,Doem Bang Nang Buat,Suphan Buri
+tha,2-131530,Don Chedi,Suphan Buri
+tha,2-131531,Mueang Suphan Buri,Suphan Buri
+tha,2-131532,Nong Ya Sai,Suphan Buri
+tha,2-131533,Sam Chuk,Suphan Buri
+tha,2-131534,Si Prachan,Suphan Buri
+tha,2-131535,Song Phi Nong,Suphan Buri
+tha,2-131536,U Thong,Suphan Buri
+tha,2-131537,Ban Na Doem,Surat Thani
+tha,2-131538,Ban Na San,Surat Thani
+tha,2-131539,Ban Ta Khun,Surat Thani
+tha,2-131540,Chai Buri,Surat Thani
+tha,2-131541,Chaiya,Surat Thani
+tha,2-131542,Don Sak,Surat Thani
+tha,2-131543,Kanchanadit,Surat Thani
+tha,2-131544,Khian Sa,Surat Thani
+tha,2-131545,Khiri Rat Nikhom,Surat Thani
+tha,2-131546,Ko Pha-Ngan,Surat Thani
+tha,2-131547,Ko Samui,Surat Thani
+tha,2-131548,Mueang Surat Thani,Surat Thani
+tha,2-131549,Phanom,Surat Thani
+tha,2-131550,Phrasaeng,Surat Thani
+tha,2-131551,Phunphin,Surat Thani
+tha,2-131552,Tha Chana,Surat Thani
+tha,2-131553,Tha Chang,Surat Thani
+tha,2-131554,Vibhavadi,Surat Thani
+tha,2-131555,Wiang Sa,Surat Thani
+tha,2-131556,Buachet,Surin
+tha,2-131557,Chom Phra,Surin
+tha,2-131558,Chumphon Buri,Surin
+tha,2-131559,Kap Choeng,Surin
+tha,2-131560,Khwao Sin Rin,Surin
+tha,2-131561,Lamduan,Surin
+tha,2-131562,Mueang Surin,Surin
+tha,2-131563,Non Narai,Surin
+tha,2-131564,Phanom Dong Rak,Surin
+tha,2-131565,Prasat,Surin
+tha,2-131566,Rattanaburi,Surin
+tha,2-131567,Samrong Thap,Surin
+tha,2-131568,Sangkha,Surin
+tha,2-131569,Sanom,Surin
+tha,2-131570,Si Narong,Surin
+tha,2-131571,Sikhoraphum,Surin
+tha,2-131572,Tha Tum,Surin
+tha,2-131573,Ban Tak,Tak
+tha,2-131574,Mae Ramat,Tak
+tha,2-131575,Mae Sot,Tak
+tha,2-131576,Mueang Tak,Tak
+tha,2-131577,Phop Phra,Tak
+tha,2-131578,Sam Ngao,Tak
+tha,2-131579,Tha Song Yang,Tak
+tha,2-131580,Umphang,Tak
+tha,2-131581,Wang Chao,Tak
+tha,2-131582,Hat Samran,Trang
+tha,2-131583,Huai Yot,Trang
+tha,2-131584,Kantang,Trang
+tha,2-131585,Mueang Trang,Trang
+tha,2-131586,Na Yong,Trang
+tha,2-131587,Palian,Trang
+tha,2-131588,Ratsada,Trang
+tha,2-131589,Sikao,Trang
+tha,2-131590,Wang Wiset,Trang
+tha,2-131591,Yan Ta Khao,Trang
+tha,2-131592,Bo Rai,Trat
+tha,2-131593,Khao Saming,Trat
+tha,2-131594,Khlong Yai,Trat
+tha,2-131595,Ko Chang,Trat
+tha,2-131596,Ko Kut,Trat
+tha,2-131597,Laem Ngop,Trat
+tha,2-131598,Mueang Trat,Trat
+tha,2-131599,Buntharik,Ubon Ratchathani
+tha,2-131600,Det Udom,Ubon Ratchathani
+tha,2-131601,Don Mot Daeng,Ubon Ratchathani
+tha,2-131602,Khemarat,Ubon Ratchathani
+tha,2-131603,Khong Chiam,Ubon Ratchathani
+tha,2-131604,Khueang Nai,Ubon Ratchathani
+tha,2-131605,Kut Khaopun,Ubon Ratchathani
+tha,2-131606,Lao Suea Kok,Ubon Ratchathani
+tha,2-131607,Muang Sam Sip,Ubon Ratchathani
+tha,2-131608,Mueang Ubon Ratchathani,Ubon Ratchathani
+tha,2-131609,Na Chaluai,Ubon Ratchathani
+tha,2-131610,Na Tan,Ubon Ratchathani
+tha,2-131611,Na Yia,Ubon Ratchathani
+tha,2-131612,Nam Khun,Ubon Ratchathani
+tha,2-131613,Nam Yuen,Ubon Ratchathani
+tha,2-131614,Phibun Mangsahan,Ubon Ratchathani
+tha,2-131615,Pho Sai,Ubon Ratchathani
+tha,2-131616,Samrong,Ubon Ratchathani
+tha,2-131617,Sawang Wirawong,Ubon Ratchathani
+tha,2-131618,Si Mueang Mai,Ubon Ratchathani
+tha,2-131619,Sirindhorn,Ubon Ratchathani
+tha,2-131620,Tan Sum,Ubon Ratchathani
+tha,2-131621,Thung Si Udom,Ubon Ratchathani
+tha,2-131622,Trakan Phuet Phon,Ubon Ratchathani
+tha,2-131623,Warin Chamrap,Ubon Ratchathani
+tha,2-131624,Ban Dung,Udon Thani
+tha,2-131625,Ban Phue,Udon Thani
+tha,2-131626,Chai Wan,Udon Thani
+tha,2-131627,Ku Kaeo,Udon Thani
+tha,2-131628,Kumphawapi,Udon Thani
+tha,2-131629,Kut Chap,Udon Thani
+tha,2-131630,Mueang Udon Thani,Udon Thani
+tha,2-131631,Na Yung,Udon Thani
+tha,2-131632,Nam Som,Udon Thani
+tha,2-131633,Non Sa-At,Udon Thani
+tha,2-131634,Nong Han,Udon Thani
+tha,2-131635,Nong Saeng,Udon Thani
+tha,2-131636,Nong Wua So,Udon Thani
+tha,2-131637,Phen,Udon Thani
+tha,2-131638,Phibun Rak,Udon Thani
+tha,2-131639,Prachaksinlapakhom,Udon Thani
+tha,2-131640,Sang Khom,Udon Thani
+tha,2-131641,Si That,Udon Thani
+tha,2-131642,Thung Fon,Udon Thani
+tha,2-131643,Wang Sam Mo,Udon Thani
+tha,2-131644,Ban Rai,Uthai Thani
+tha,2-131645,Huai Khot,Uthai Thani
+tha,2-131646,Lan Sak,Uthai Thani
+tha,2-131647,Mueang Uthai Thani,Uthai Thani
+tha,2-131648,Nong Chang,Uthai Thani
+tha,2-131649,Nong Khayang,Uthai Thani
+tha,2-131650,Sawang Arom,Uthai Thani
+tha,2-131651,Thap Than,Uthai Thani
+tha,2-131652,Ban Khok,Uttaradit
+tha,2-131653,Fak Tha,Uttaradit
+tha,2-131654,Laplae,Uttaradit
+tha,2-131655,Mueang Uttaradit,Uttaradit
+tha,2-131656,Nam Pat,Uttaradit
+tha,2-131657,Phichai,Uttaradit
+tha,2-131658,Tha Pla,Uttaradit
+tha,2-131659,Thong Saen Khan,Uttaradit
+tha,2-131660,Tron,Uttaradit
+tha,2-131661,Bannang Sata,Yala
+tha,2-131662,Betong,Yala
+tha,2-131663,Kabang,Yala
+tha,2-131664,Krong Pinang,Yala
+tha,2-131665,Mueang Yala,Yala
+tha,2-131666,Raman,Yala
+tha,2-131667,Than To,Yala
+tha,2-131668,Yaha,Yala
+tha,2-131669,Kham Khuean Kaeo,Yasothon
+tha,2-131670,Kho Wang,Yasothon
+tha,2-131671,Kut Chum,Yasothon
+tha,2-131672,Loeng Nok Tha,Yasothon
+tha,2-131673,Maha Chana Chai,Yasothon
+tha,2-131674,Mueang Yasothon,Yasothon
+tha,2-131675,Pa Tio,Yasothon
+tha,2-131676,Sai Mun,Yasothon
+tha,2-131677,Thai Charoen,Yasothon
 grc,2-135886,Notioy Aigaioy,Aigaioy
 grc,2-135887,Voreioy Aigaioy,Aigaioy
 grc,2-135888,Attikis,Attikis
@@ -4655,6 +7086,53 @@ grc,2-135895,Ionion Nison,Peloponnisoy Dytikis Elladas kai Ionioy Nison
 grc,2-135896,Peloponnisoy,Peloponnisoy Dytikis Elladas kai Ionioy Nison
 grc,2-135897,Stereas Elladas,Thessalias Stereas Elladas
 grc,2-135898,Thessalias,Thessalias Stereas Elladas
+irl,2-136177,Bailieborough - Cootehill Lea-6,Cavan
+irl,2-136178,Ballyjamesduff Lea-6,Cavan
+irl,2-136179,Cavan - Belturbet Lea-6,Cavan
+irl,2-136198,East Cork Lea-6,Cork
+irl,2-136202,Donegal Lea-6,Donegal
+irl,2-136203,Glenties Lea-6,Donegal
+irl,2-136205,Stranorlar Lea-6,Donegal
+irl,2-136218,Dundrum Lea-7,Dublin
+irl,2-136234,Stillorgan Lea-6,Dublin
+irl,2-136242,Galway City Central Lea-6,Galway
+irl,2-136243,Galway City East Lea-6,Galway
+irl,2-136244,Galway City West Lea-6,Galway
+irl,2-136266,Borris-In-Ossory -Mountmellick Lea-6,Laois
+irl,2-136267,Graiguecullen -Portarlington-Lea-6,Laois
+irl,2-136268,Portlaoise Lea-7,Laois
+irl,2-136269,Ballinamore-Lea-6,Leitrim
+irl,2-136270,Carrick-On-Shannon Lea-6,Leitrim
+irl,2-136271,Manorhamilton Lea-6,Leitrim
+irl,2-136272,Adare-Rathkeale Lea-6,Limerick
+irl,2-136273,Cappamore-Kilmallock Lea-7,Limerick
+irl,2-136274,Limerick City East Lea-7,Limerick
+irl,2-136275,Limerick City North Lea-7,Limerick
+irl,2-136276,Limerick City West Lea-7,Limerick
+irl,2-136277,Newcastle West Lea-6,Limerick
+irl,2-136278,Ballymahon Lea-6,Longford
+irl,2-136285,Dundalk-Carlingford Lea-6,Louth
+irl,2-136292,Ashbourne Lea-6,Meath
+irl,2-136293,Kells Lea-7,Meath
+irl,2-136294,Laytown Bettystown-Lea-7,Meath
+irl,2-136295,Navan Lea-7,Meath
+irl,2-136296,Ratoath Lea-7,Meath
+irl,2-136297,Trim Lea-6,Meath
+irl,2-136301,Birr Lea-6,Offaly
+irl,2-136302,Edenderry Lea-6,Offaly
+irl,2-136303,Tullamore Lea-7,Offaly
+irl,2-136304,Athlone Lea-6,Roscommon
+irl,2-136305,Boyle Lea-6,Roscommon
+irl,2-136306,Roscommon Lea-6,Roscommon
+irl,2-136307,Ballymote-Tobercurry Lea-7,Sligo
+irl,2-136312,Cashel-Tipperary Lea-7,Tipperary
+irl,2-136321,Tramore-Waterford City West Lea-6,Waterford
+irl,2-136322,Waterford City East Lea-6,Waterford
+irl,2-136323,Waterford City South Lea-6,Waterford
+irl,2-136334,Arklow Lea-6,Wicklow
+irl,2-136335,Baltinglass Lea-6,Wicklow
+irl,2-136338,Greystones Lea-6,Wicklow
+irl,2-136339,Wicklow Lea-6,Wicklow
 ltu,2-136537,Alytaus M. Sav.,Alytaus apskr.
 ltu,2-136538,Alytaus R. Sav.,Alytaus apskr.
 ltu,2-136539,Druskininkų Sav.,Alytaus apskr.
@@ -4715,6 +7193,356 @@ ltu,2-136593,Pakruojo R. Sav.,Šiaulių apskr.
 ltu,2-136594,Radviliškio R. Sav.,Šiaulių apskr.
 ltu,2-136595,Šiaulių M. Sav.,Šiaulių apskr.
 ltu,2-136596,Šiaulių R. Sav.,Šiaulių apskr.
+prt,2-137862,Albergaria-A-Velha,Aveiro
+prt,2-137863,Anadia,Aveiro
+prt,2-137864,Arouca,Aveiro
+prt,2-137865,Aveiro,Aveiro
+prt,2-137866,Castelo De Paiva,Aveiro
+prt,2-137867,Espinho,Aveiro
+prt,2-137868,Estarreja,Aveiro
+prt,2-137869,Mealhada,Aveiro
+prt,2-137870,Murtosa,Aveiro
+prt,2-137871,Oliveira De Azeméis,Aveiro
+prt,2-137872,Oliveira Do Bairro,Aveiro
+prt,2-137873,Ovar,Aveiro
+prt,2-137874,Santa Maria Da Feira,Aveiro
+prt,2-137875,Sever Do Vouga,Aveiro
+prt,2-137876,São João Da Madeira,Aveiro
+prt,2-137877,Vagos,Aveiro
+prt,2-137878,Vale De Cambra,Aveiro
+prt,2-137879,Águeda,Aveiro
+prt,2-137880,Ílhavo,Aveiro
+prt,2-137881,Aljustrel,Beja
+prt,2-137882,Almodôvar,Beja
+prt,2-137883,Alvito,Beja
+prt,2-137884,Barrancos,Beja
+prt,2-137885,Beja,Beja
+prt,2-137886,Castro Verde,Beja
+prt,2-137887,Cuba,Beja
+prt,2-137888,Ferreira Do Alentejo,Beja
+prt,2-137889,Moura,Beja
+prt,2-137890,Mértola,Beja
+prt,2-137891,Odemira,Beja
+prt,2-137892,Ourique,Beja
+prt,2-137893,Serpa,Beja
+prt,2-137894,Vidigueira,Beja
+prt,2-137895,Amares,Braga
+prt,2-137896,Barcelos,Braga
+prt,2-137897,Braga,Braga
+prt,2-137898,Cabeceiras De Basto,Braga
+prt,2-137899,Celorico De Basto,Braga
+prt,2-137900,Esposende,Braga
+prt,2-137901,Fafe,Braga
+prt,2-137902,Guimarães,Braga
+prt,2-137903,Póvoa De Lanhoso,Braga
+prt,2-137904,Terras De Bouro,Braga
+prt,2-137905,Vieira Do Minho,Braga
+prt,2-137906,Vila Nova De Famalicão,Braga
+prt,2-137907,Vila Verde,Braga
+prt,2-137908,Vizela,Braga
+prt,2-137909,Alfândega Da Fé,Bragança
+prt,2-137910,Bragança,Bragança
+prt,2-137911,Carrazeda De Ansiães,Bragança
+prt,2-137912,Freixo De Espada À Cinta,Bragança
+prt,2-137913,Macedo De Cavaleiros,Bragança
+prt,2-137914,Miranda Do Douro,Bragança
+prt,2-137915,Mirandela,Bragança
+prt,2-137916,Mogadouro,Bragança
+prt,2-137917,Torre De Moncorvo,Bragança
+prt,2-137918,Vila Flor,Bragança
+prt,2-137919,Vimioso,Bragança
+prt,2-137920,Vinhais,Bragança
+prt,2-137921,Belmonte,Castelo Branco
+prt,2-137922,Castelo Branco,Castelo Branco
+prt,2-137923,Covilhã,Castelo Branco
+prt,2-137924,Fundão,Castelo Branco
+prt,2-137925,Idanha-A-Nova,Castelo Branco
+prt,2-137926,Oleiros,Castelo Branco
+prt,2-137927,Penamacor,Castelo Branco
+prt,2-137928,Proença-A-Nova,Castelo Branco
+prt,2-137929,Sertã,Castelo Branco
+prt,2-137930,Vila De Rei,Castelo Branco
+prt,2-137931,Vila Velha De Ródão,Castelo Branco
+prt,2-137932,Arganil,Coimbra
+prt,2-137933,Cantanhede,Coimbra
+prt,2-137934,Coimbra,Coimbra
+prt,2-137935,Condeixa-A-Nova,Coimbra
+prt,2-137936,Figueira Da Foz,Coimbra
+prt,2-137937,Góis,Coimbra
+prt,2-137938,Lousã,Coimbra
+prt,2-137939,Mira,Coimbra
+prt,2-137940,Miranda Do Corvo,Coimbra
+prt,2-137941,Montemor-O-Velho,Coimbra
+prt,2-137942,Oliveira Do Hospital,Coimbra
+prt,2-137943,Pampilhosa Da Serra,Coimbra
+prt,2-137944,Penacova,Coimbra
+prt,2-137945,Penela,Coimbra
+prt,2-137946,Soure,Coimbra
+prt,2-137947,Tábua,Coimbra
+prt,2-137948,Vila Nova De Poiares,Coimbra
+prt,2-137949,Albufeira,Faro
+prt,2-137950,Alcoutim,Faro
+prt,2-137951,Aljezur,Faro
+prt,2-137952,Castro Marim,Faro
+prt,2-137953,Faro,Faro
+prt,2-137954,Lagoa,Faro
+prt,2-137955,Lagos,Faro
+prt,2-137956,Loulé,Faro
+prt,2-137957,Monchique,Faro
+prt,2-137958,Olhão,Faro
+prt,2-137959,Portimão,Faro
+prt,2-137960,Silves,Faro
+prt,2-137961,São Brás De Alportel,Faro
+prt,2-137962,Tavira,Faro
+prt,2-137963,Vila Do Bispo,Faro
+prt,2-137964,Vila Real De Santo António,Faro
+prt,2-137965,Aguiar Da Beira,Guarda
+prt,2-137966,Almeida,Guarda
+prt,2-137967,Celorico Da Beira,Guarda
+prt,2-137968,Figueira De Castelo Rodrigo,Guarda
+prt,2-137969,Fornos De Algodres,Guarda
+prt,2-137970,Gouveia,Guarda
+prt,2-137971,Guarda,Guarda
+prt,2-137972,Manteigas,Guarda
+prt,2-137973,Mêda,Guarda
+prt,2-137974,Pinhel,Guarda
+prt,2-137975,Sabugal,Guarda
+prt,2-137976,Seia,Guarda
+prt,2-137977,Trancoso,Guarda
+prt,2-137978,Vila Nova De Foz Côa,Guarda
+prt,2-137979,Angra Do Heroísmo,Ilha Terceira
+prt,2-137980,Praia Da Vitória,Ilha Terceira
+prt,2-137981,Santa Cruz Da Graciosa,Ilha da Graciosa
+prt,2-137982,Calheta,Ilha da Madeira (Madeira)
+prt,2-137983,Câmara De Lobos,Ilha da Madeira (Madeira)
+prt,2-137984,Funchal,Ilha da Madeira (Madeira)
+prt,2-137985,Machico,Ilha da Madeira (Madeira)
+prt,2-137986,Ponta Do Sol,Ilha da Madeira (Madeira)
+prt,2-137987,Porto Moniz,Ilha da Madeira (Madeira)
+prt,2-137988,Ribeira Brava,Ilha da Madeira (Madeira)
+prt,2-137989,Santa Cruz,Ilha da Madeira (Madeira)
+prt,2-137990,Santana,Ilha da Madeira (Madeira)
+prt,2-137991,São Vicente,Ilha da Madeira (Madeira)
+prt,2-137992,Porto Santo,Ilha de Porto Santo (Madeira)
+prt,2-137993,Calheta De São Jorge,Ilha de São Jorge
+prt,2-137994,Velas,Ilha de São Jorge
+prt,2-137995,Horta,Ilha do Faial
+prt,2-137996,Lajes Do Pico,Ilha do Pico
+prt,2-137997,Madalena,Ilha do Pico
+prt,2-137998,São Roque Do Pico,Ilha do Pico
+prt,2-137999,Alcobaça,Leiria
+prt,2-138000,Alvaiázere,Leiria
+prt,2-138001,Ansião,Leiria
+prt,2-138002,Batalha,Leiria
+prt,2-138003,Bombarral,Leiria
+prt,2-138004,Caldas Da Rainha,Leiria
+prt,2-138005,Castanheira De Pêra,Leiria
+prt,2-138006,Figueiró Dos Vinhos,Leiria
+prt,2-138007,Leiria,Leiria
+prt,2-138008,Marinha Grande,Leiria
+prt,2-138009,Nazaré,Leiria
+prt,2-138010,Pedrógão Grande,Leiria
+prt,2-138011,Peniche,Leiria
+prt,2-138012,Pombal,Leiria
+prt,2-138013,Porto De Mós,Leiria
+prt,2-138014,Óbidos,Leiria
+prt,2-138015,Alenquer,Lisboa
+prt,2-138016,Amadora,Lisboa
+prt,2-138017,Arruda Dos Vinhos,Lisboa
+prt,2-138018,Azambuja,Lisboa
+prt,2-138019,Cadaval,Lisboa
+prt,2-138020,Cascais,Lisboa
+prt,2-138021,Lisboa,Lisboa
+prt,2-138022,Loures,Lisboa
+prt,2-138023,Lourinhã,Lisboa
+prt,2-138024,Mafra,Lisboa
+prt,2-138025,Odivelas,Lisboa
+prt,2-138026,Oeiras,Lisboa
+prt,2-138027,Sintra,Lisboa
+prt,2-138028,Sobral De Monte Agraço,Lisboa
+prt,2-138029,Torres Vedras,Lisboa
+prt,2-138030,Vila Franca De Xira,Lisboa
+prt,2-138031,Alter Do Chão,Portalegre
+prt,2-138032,Arronches,Portalegre
+prt,2-138033,Avis,Portalegre
+prt,2-138034,Campo Maior,Portalegre
+prt,2-138035,Castelo De Vide,Portalegre
+prt,2-138036,Crato,Portalegre
+prt,2-138037,Elvas,Portalegre
+prt,2-138038,Fronteira,Portalegre
+prt,2-138039,Gavião,Portalegre
+prt,2-138040,Marvão,Portalegre
+prt,2-138041,Monforte,Portalegre
+prt,2-138042,Nisa,Portalegre
+prt,2-138043,Ponte De Sor,Portalegre
+prt,2-138044,Portalegre,Portalegre
+prt,2-138045,Sousel,Portalegre
+prt,2-138046,Amarante,Porto
+prt,2-138047,Baião,Porto
+prt,2-138048,Felgueiras,Porto
+prt,2-138049,Gondomar,Porto
+prt,2-138050,Lousada,Porto
+prt,2-138051,Maia,Porto
+prt,2-138052,Marco De Canaveses,Porto
+prt,2-138053,Matosinhos,Porto
+prt,2-138054,Paredes,Porto
+prt,2-138055,Paços De Ferreira,Porto
+prt,2-138056,Penafiel,Porto
+prt,2-138057,Porto,Porto
+prt,2-138058,Póvoa De Varzim,Porto
+prt,2-138059,Santo Tirso,Porto
+prt,2-138060,Trofa,Porto
+prt,2-138061,Valongo,Porto
+prt,2-138062,Vila Do Conde,Porto
+prt,2-138063,Vila Nova De Gaia,Porto
+prt,2-138064,Abrantes,Santarém
+prt,2-138065,Alcanena,Santarém
+prt,2-138066,Almeirim,Santarém
+prt,2-138067,Alpiarça,Santarém
+prt,2-138068,Benavente,Santarém
+prt,2-138069,Cartaxo,Santarém
+prt,2-138070,Chamusca,Santarém
+prt,2-138071,Constância,Santarém
+prt,2-138072,Coruche,Santarém
+prt,2-138073,Entroncamento,Santarém
+prt,2-138074,Ferreira Do Zêzere,Santarém
+prt,2-138075,Golegã,Santarém
+prt,2-138076,Mação,Santarém
+prt,2-138077,Ourém,Santarém
+prt,2-138078,Rio Maior,Santarém
+prt,2-138079,Salvaterra De Magos,Santarém
+prt,2-138080,Santarém,Santarém
+prt,2-138081,Sardoal,Santarém
+prt,2-138082,Tomar,Santarém
+prt,2-138083,Torres Novas,Santarém
+prt,2-138084,Vila Nova Da Barquinha,Santarém
+prt,2-138085,Alcochete,Setúbal
+prt,2-138086,Alcácer Do Sal,Setúbal
+prt,2-138087,Almada,Setúbal
+prt,2-138088,Barreiro,Setúbal
+prt,2-138089,Grândola,Setúbal
+prt,2-138090,Moita,Setúbal
+prt,2-138091,Montijo,Setúbal
+prt,2-138092,Palmela,Setúbal
+prt,2-138093,Santiago Do Cacém,Setúbal
+prt,2-138094,Seixal,Setúbal
+prt,2-138095,Sesimbra,Setúbal
+prt,2-138096,Setúbal,Setúbal
+prt,2-138097,Sines,Setúbal
+prt,2-138098,Arcos De Valdevez,Viana do Castelo
+prt,2-138099,Caminha,Viana do Castelo
+prt,2-138100,Melgaço,Viana do Castelo
+prt,2-138101,Monção,Viana do Castelo
+prt,2-138102,Paredes De Coura,Viana do Castelo
+prt,2-138103,Ponte Da Barca,Viana do Castelo
+prt,2-138104,Ponte De Lima,Viana do Castelo
+prt,2-138105,Valença,Viana do Castelo
+prt,2-138106,Viana Do Castelo,Viana do Castelo
+prt,2-138107,Vila Nova De Cerveira,Viana do Castelo
+prt,2-138108,Alijó,Vila Real
+prt,2-138109,Boticas,Vila Real
+prt,2-138110,Chaves,Vila Real
+prt,2-138111,Mesão Frio,Vila Real
+prt,2-138112,Mondim De Basto,Vila Real
+prt,2-138113,Montalegre,Vila Real
+prt,2-138114,Murça,Vila Real
+prt,2-138115,Peso Da Régua,Vila Real
+prt,2-138116,Ribeira De Pena,Vila Real
+prt,2-138117,Sabrosa,Vila Real
+prt,2-138118,Santa Marta De Penaguião,Vila Real
+prt,2-138119,Valpaços,Vila Real
+prt,2-138120,Vila Pouca De Aguiar,Vila Real
+prt,2-138121,Vila Real,Vila Real
+prt,2-138122,Armamar,Viseu
+prt,2-138123,Carregal Do Sal,Viseu
+prt,2-138124,Castro Daire,Viseu
+prt,2-138125,Cinfães,Viseu
+prt,2-138126,Lamego,Viseu
+prt,2-138127,Mangualde,Viseu
+prt,2-138128,Moimenta Da Beira,Viseu
+prt,2-138129,Mortágua,Viseu
+prt,2-138130,Nelas,Viseu
+prt,2-138131,Oliveira De Frades,Viseu
+prt,2-138132,Penalva Do Castelo,Viseu
+prt,2-138133,Penedono,Viseu
+prt,2-138134,Resende,Viseu
+prt,2-138135,Santa Comba Dão,Viseu
+prt,2-138136,Sernancelhe,Viseu
+prt,2-138137,Sátão,Viseu
+prt,2-138138,São João Da Pesqueira,Viseu
+prt,2-138139,São Pedro Do Sul,Viseu
+prt,2-138140,Tabuaço,Viseu
+prt,2-138141,Tarouca,Viseu
+prt,2-138142,Tondela,Viseu
+prt,2-138143,Vila Nova De Paiva,Viseu
+prt,2-138144,Viseu,Viseu
+prt,2-138145,Vouzela,Viseu
+prt,2-138146,Alandroal,Évora
+prt,2-138147,Arraiolos,Évora
+prt,2-138148,Borba,Évora
+prt,2-138149,Estremoz,Évora
+prt,2-138150,Montemor-O-Novo,Évora
+prt,2-138151,Mora,Évora
+prt,2-138152,Mourão,Évora
+prt,2-138153,Portel,Évora
+prt,2-138154,Redondo,Évora
+prt,2-138155,Reguengos De Monsaraz,Évora
+prt,2-138156,Vendas Novas,Évora
+prt,2-138157,Viana Do Alentejo,Évora
+prt,2-138158,Vila Viçosa,Évora
+prt,2-138159,Évora,Évora
+esp,2-141935,Almería,Andalucía
+esp,2-141936,Cádiz,Andalucía
+esp,2-141937,Córdoba,Andalucía
+esp,2-141938,Granada,Andalucía
+esp,2-141939,Huelva,Andalucía
+esp,2-141940,Jaén,Andalucía
+esp,2-141941,Málaga,Andalucía
+esp,2-141942,Sevilla,Andalucía
+esp,2-141943,Huesca,Aragón
+esp,2-141944,Teruel,Aragón
+esp,2-141945,Zaragoza,Aragón
+esp,2-141946,Cantabria,Cantabria
+esp,2-141947,Santa Cruz de Tenerife,Canarias
+esp,2-141948,Las Palmas,Canarias
+esp,2-141949,Burgos,Castilla y León
+esp,2-141950,León,Castilla y León
+esp,2-141951,Palencia,Castilla y León
+esp,2-141952,Salamanca,Castilla y León
+esp,2-141953,Segovia,Castilla y León
+esp,2-141954,Soria,Castilla y León
+esp,2-141955,Valladolid,Castilla y León
+esp,2-141956,Zamora,Castilla y León
+esp,2-141957,Ávila,Castilla y León
+esp,2-141958,Albacete,Castilla-La Mancha
+esp,2-141959,Ciudad Real,Castilla-La Mancha
+esp,2-141960,Cuenca,Castilla-La Mancha
+esp,2-141961,Guadalajara,Castilla-La Mancha
+esp,2-141962,Toledo,Castilla-La Mancha
+esp,2-141963,Barcelona,Cataluña
+esp,2-141964,Girona,Cataluña
+esp,2-141965,Lleida,Cataluña
+esp,2-141966,Tarragona,Cataluña
+esp,2-141967,Ceuta,Ceuta
+esp,2-141968,Navarra,Comunidad Foral de Navarra
+esp,2-141969,Madrid,Comunidad de Madrid
+esp,2-141970,Alicante,Comunitat Valenciana
+esp,2-141971,Castellón/Castelló,Comunitat Valenciana
+esp,2-141972,Valencia/Valéncia,Comunitat Valenciana
+esp,2-141973,Badajoz,Extremadura
+esp,2-141974,Cáceres,Extremadura
+esp,2-141975,"Coruña, A",Galicia
+esp,2-141976,Lugo,Galicia
+esp,2-141977,Ourense,Galicia
+esp,2-141978,Pontevedra,Galicia
+esp,2-141979,"Balears, Illes",Illes Balears
+esp,2-141980,"Rioja, La",La Rioja
+esp,2-141981,Melilla,Melilla
+esp,2-141982,Araba/Álava,País Vasco
+esp,2-141983,Bizkaia,País Vasco
+esp,2-141984,Gipuzkoa,País Vasco
+esp,2-141985,Asturias,Principado de Asturias
+esp,2-141986,Murcia,Región de Murcia
 gbr,2-142560,Barking And Dagenham,England
 gbr,2-142561,Barnet,England
 gbr,2-142562,Barnsley,England
@@ -4944,6 +7772,20 @@ aus,2-145042,Derby-West Kimberley,Western Australia
 aus,2-145076,Halls Creek,Western Australia
 aus,2-145112,Wyndham-East Kimberley,Western Australia
 aus,2-145184,Broome,Western Australia
+fji,2-145236,Naitasiri,Central Division
+fji,2-145237,Namosi,Central Division
+fji,2-145238,Rewa,Central Division
+fji,2-145239,Serua,Central Division
+fji,2-145240,Tailevu,Central Division
+fji,2-145241,Lau,Eastern Division
+fji,2-145242,Lomaiviti,Eastern Division
+fji,2-145244,Kadavu,Eastern Division
+fji,2-145245,Bua,Northern Division
+fji,2-145246,Cakaudrove,Northern Division
+fji,2-145247,Macuata,Northern Division
+fji,2-145248,Ba,Western Division
+fji,2-145249,Nadroga_Navosa,Western Division
+fji,2-145250,Ra,Western Division
 nzl,2-145356,Auckland,Auckland Region
 nzl,2-145357,Kawerau District,Bay of Plenty Region
 nzl,2-145358,Rotorua District,Bay of Plenty Region
@@ -5097,6 +7939,71 @@ png,2-145509,Tambul/Nebilyer District,Western Highlands Province
 png,2-145510,Middle Fly District,Western Province
 png,2-145511,North Fly District,Western Province
 png,2-145512,South Fly District,Western Province
+slb,2-145557,Administrative Unit Not Available,Central
+slb,2-145558,Administrative Unit Not Available,Choiseul
+slb,2-145559,Administrative Unit Not Available,Guadalcanal
+slb,2-145560,Administrative Unit Not Available,Honiara
+slb,2-145561,Administrative Unit Not Available,Isabel
+slb,2-145562,Administrative Unit Not Available,Makira-Ulawa
+slb,2-145563,Administrative Unit Not Available,Malaita
+slb,2-145564,Administrative Unit Not Available,Rennell-Bell
+slb,2-145565,Administrative Unit Not Available,Temotu
+slb,2-145566,Administrative Unit Not Available,Western
+vut,2-145608,Central Malekula,Malampa - Rural
+vut,2-145609,North Ambrym,Malampa - Rural
+vut,2-145610,North East Malekula,Malampa - Rural
+vut,2-145611,North West Malekula,Malampa - Rural
+vut,2-145612,Paama,Malampa - Rural
+vut,2-145613,South East Ambrym,Malampa - Rural
+vut,2-145614,South East Malekula,Malampa - Rural
+vut,2-145615,South Malekula,Malampa - Rural
+vut,2-145616,South West Malekula,Malampa - Rural
+vut,2-145617,West Ambrym,Malampa - Rural
+vut,2-145618,Central Pentecost 1,Penama - Rural
+vut,2-145619,Central Pentecost 2,Penama - Rural
+vut,2-145620,East Ambae,Penama - Rural
+vut,2-145621,North Ambae,Penama - Rural
+vut,2-145622,North Maewo,Penama - Rural
+vut,2-145623,North Pentecost,Penama - Rural
+vut,2-145624,South Ambae,Penama - Rural
+vut,2-145625,South Maewo,Penama - Rural
+vut,2-145626,South Pentecost,Penama - Rural
+vut,2-145627,West Ambae,Penama - Rural
+vut,2-145628,Canal - Fanafo,Sanma - Rural
+vut,2-145629,East Malo,Sanma - Rural
+vut,2-145630,East Santo,Sanma - Rural
+vut,2-145631,North Santo,Sanma - Rural
+vut,2-145632,North West Santo,Sanma - Rural
+vut,2-145633,South East Santo,Sanma - Rural
+vut,2-145634,South Santo,Sanma - Rural
+vut,2-145635,West Malo,Sanma - Rural
+vut,2-145636,West Santo,Sanma - Rural
+vut,2-145637,Luganville,Sanma - Urban
+vut,2-145639,Erakor,Shefa - Rural
+vut,2-145640,Eratap,Shefa - Rural
+vut,2-145641,Eton,Shefa - Rural
+vut,2-145644,Malorua,Shefa - Rural
+vut,2-145645,Mele,Shefa - Rural
+vut,2-145646,Nguna,Shefa - Rural
+vut,2-145647,North Efate,Shefa - Rural
+vut,2-145648,North Tongoa,Shefa - Rural
+vut,2-145649,Pango,Shefa - Rural
+vut,2-145650,South Epi,Shefa - Rural
+vut,2-145651,Tongariki,Shefa - Rural
+vut,2-145652,Varisu,Shefa - Rural
+vut,2-145653,Vermali,Shefa - Rural
+vut,2-145654,Vermaul,Shefa - Rural
+vut,2-145655,Port Vila,Shefa - Urban
+vut,2-145659,Middle Bush Tanna,Tafea - Rural
+vut,2-145660,North Erromango,Tafea - Rural
+vut,2-145661,North Tanna,Tafea - Rural
+vut,2-145663,South Tanna,Tafea - Rural
+vut,2-145664,South West Tanna,Tafea - Rural
+vut,2-145665,West Tanna,Tafea - Rural
+vut,2-145666,Whitesands,Tafea - Rural
+vut,2-145667,Gaua,Torba - Rural
+vut,2-145670,Motalava,Torba - Rural
+vut,2-145673,Vanua Lava,Torba - Rural
 uga,2-145723,Bugiri,Eastern
 moz,2-145962,Cidade De Nampula,Nampula
 moz,2-145963,Rapale,Nampula
@@ -5179,6 +8086,94 @@ gha,2-146048,Ablekuma North Municipal,Greater Accra
 gha,2-146049,Ablekuma West Municipal,Greater Accra
 gha,2-146050,Ablekuma Central Municipal,Greater Accra
 gha,2-146051,Accra Metropolis,Greater Accra
+mmr,2-146115,Myitkyina,Kachin
+mmr,2-146116,Mohnyin,Kachin
+mmr,2-146117,Bhamo,Kachin
+mmr,2-146118,Puta-O,Kachin
+mmr,2-146119,Loikaw,Kayah
+mmr,2-146120,Bawlake,Kayah
+mmr,2-146121,Hpa-An,Kayin
+mmr,2-146122,Myawaddy,Kayin
+mmr,2-146123,Kawkareik,Kayin
+mmr,2-146124,Hpapun,Kayin
+mmr,2-146125,Falam,Chin
+mmr,2-146126,Mindat,Chin
+mmr,2-146127,Hakha,Chin
+mmr,2-146128,Matupi,Chin
+mmr,2-146129,Sagaing,Sagaing
+mmr,2-146130,Shwebo,Sagaing
+mmr,2-146131,Monywa,Sagaing
+mmr,2-146132,Katha,Sagaing
+mmr,2-146133,Kale,Sagaing
+mmr,2-146134,Tamu,Sagaing
+mmr,2-146135,Mawlaik,Sagaing
+mmr,2-146136,Hkamti,Sagaing
+mmr,2-146137,Yinmarbin,Sagaing
+mmr,2-146138,Kanbalu,Sagaing
+mmr,2-146139,Kawlin,Sagaing
+mmr,2-146140,Naga Self-Administered Zone,Sagaing
+mmr,2-146141,Dawei,Tanintharyi
+mmr,2-146142,Myeik,Tanintharyi
+mmr,2-146143,Kawthoung,Tanintharyi
+mmr,2-146144,Bago,Bago (East)
+mmr,2-146145,Taungoo,Bago (East)
+mmr,2-146146,Pyay,Bago (West)
+mmr,2-146147,Thayarwady,Bago (West)
+mmr,2-146148,Magway,Magway
+mmr,2-146149,Minbu,Magway
+mmr,2-146150,Thayet,Magway
+mmr,2-146151,Pakokku,Magway
+mmr,2-146152,Gangaw,Magway
+mmr,2-146153,Mandalay,Mandalay
+mmr,2-146154,Pyinoolwin,Mandalay
+mmr,2-146155,Kyaukse,Mandalay
+mmr,2-146156,Myingyan,Mandalay
+mmr,2-146157,Nyaung-U,Mandalay
+mmr,2-146158,Yamethin,Mandalay
+mmr,2-146159,Meiktila,Mandalay
+mmr,2-146160,Mawlamyine,Mon
+mmr,2-146161,Thaton,Mon
+mmr,2-146162,Sittwe,Rakhine
+mmr,2-146163,Maungdaw,Rakhine
+mmr,2-146164,Kyaukpyu,Rakhine
+mmr,2-146165,Thandwe,Rakhine
+mmr,2-146166,Mrauk-U,Rakhine
+mmr,2-146167,Yangon (North),Yangon
+mmr,2-146168,Yangon (East),Yangon
+mmr,2-146169,Yangon (South),Yangon
+mmr,2-146170,Yangon (West),Yangon
+mmr,2-146171,Taunggyi,Shan (South)
+mmr,2-146172,Loilen,Shan (South)
+mmr,2-146173,Langkho,Shan (South)
+mmr,2-146174,Danu Self-Administered Zone,Shan (South)
+mmr,2-146175,Pa-O Self-Administered Zone,Shan (South)
+mmr,2-146176,Lashio,Shan (North)
+mmr,2-146177,Muse,Shan (North)
+mmr,2-146178,Kyaukme,Shan (North)
+mmr,2-146179,Hopang,Shan (North)
+mmr,2-146180,Matman,Shan (North)
+mmr,2-146181,Mongmit,Shan (North)
+mmr,2-146182,Pa Laung Self-Administered Zone,Shan (North)
+mmr,2-146183,Kokang Self-Administered Zone,Shan (North)
+mmr,2-146184,Kengtung,Shan (East)
+mmr,2-146185,Monghsat,Shan (East)
+mmr,2-146186,Tachileik,Shan (East)
+mmr,2-146187,Pathein,Ayeyarwady
+mmr,2-146188,Hinthada,Ayeyarwady
+mmr,2-146189,Myaungmya,Ayeyarwady
+mmr,2-146190,Labutta,Ayeyarwady
+mmr,2-146191,Maubin,Ayeyarwady
+mmr,2-146192,Pyapon,Ayeyarwady
+mmr,2-146193,Oke Ta Ra,Nay Pyi Taw
+mmr,2-146194,Det Khi Na,Nay Pyi Taw
+prt,2-146195,Lajes das Flores,Ilha das Flores
+prt,2-146196,Santa Cruz das Flores,Ilha das Flores
+prt,2-146199,Lagoa,Ilha de São Miguel
+prt,2-146200,Nordeste,Ilha de São Miguel
+prt,2-146201,Ponta Delgada,Ilha de São Miguel
+prt,2-146202,Povoação,Ilha de São Miguel
+prt,2-146203,Ribeira Grande,Ilha de São Miguel
+prt,2-146204,Vila Franca do Campo,Ilha de São Miguel
 vnm,2-146482,Cao Sơn,Phú Thọ
 vnm,2-146483,Phú Quốc,An Giang
 vnm,2-146484,Ô Loan,Đắk Lắk
@@ -8489,6 +11484,8 @@ vnm,2-149797,Khánh Hưng,Cà Mau
 vnm,2-149798,Tam Ngãi,Vĩnh Long
 vnm,2-149799,Gò Nổi,Đà Nẵng
 vnm,2-149800,Hồng Sơn,Hà Nội
+irl,2-149821,Inishowen LEA-9,Donegal
+irl,2-149822,Letterkenny Lea-10,Donegal
 aus,2-149823,Albury,New South Wales
 aus,2-149824,Armidale,New South Wales
 aus,2-149825,Ballina,New South Wales
@@ -8966,3 +11963,94 @@ gha,2-150526,Birim South,Eastern
 gha,2-150527,Obuasi East,Ashanti
 gha,2-150528,Abuakwa North,Eastern
 gha,2-150529,Abuakwa South,Eastern
+cub,2-150530,Guáimaro,Camagüey
+cub,2-150531,Nuevitas,Camagüey
+cub,2-150532,Esmeralda,Camagüey
+irl,2-150538,Kildare — Newbridge Lea-9,Kildare
+irl,2-150539,Maynooth Lea-9,Kildare
+irl,2-150540,Athy Lea-6,Kildare
+irl,2-150541,Naas Lea-9,Kildare
+irl,2-150542,New Ross Lea-8,Wexford
+irl,2-150543,Enniscorthy Lea-8,Wexford
+irl,2-150544,Wexford Lea-10,Wexford
+irl,2-150545,Gorey lea-8,Wexford
+irl,2-150546,Muinebeag Lea-8,Carlow
+irl,2-150547,Carlow Lea-10,Carlow
+irl,2-150548,Kilkenny City-East Lea-6,Kilkenny
+irl,2-150549,Piltown Lea-6,Kilkenny
+irl,2-150550,Castlecomer Lea-6,Kilkenny
+irl,2-150551,Kilkenny City-West Lea-6,Kilkenny
+irl,2-150552,Templemore—Thurles Lea-9,Tipperary
+irl,2-150553,Nenagh Lea-9,Tipperary
+irl,2-150554,Carrick-On-Suir Lea-6,Tipperary
+irl,2-150555,Clonmel Lea-9,Tipperary
+irl,2-150556,Comeragh Lea-6,Waterford
+irl,2-150557,Dungarvan—Lismore Lea-8,Waterford
+irl,2-150558,Ballincollig — Carrigaline Lea-10,Cork
+irl,2-150559,Bandon - Kinsale Lea-6,Cork
+irl,2-150560,Blarney — Macroom Lea-6,Cork
+irl,2-150561,Cobh Lea-7,Cork
+irl,2-150562,Cork City North Central,Cork
+irl,2-150563,Cork City North East,Cork
+irl,2-150564,Cork City North West,Cork
+irl,2-150565,Cork City South Central,Cork
+irl,2-150566,Cork City South East,Cork
+irl,2-150567,Cork City South West,Cork
+irl,2-150568,Fermoy Lea-6,Cork
+irl,2-150569,Kanturk — Mallow Lea-6,Cork
+irl,2-150570,Killarney Lea-8,Cork
+irl,2-150571,West Cork Lea-8,Cork
+irl,2-150572,South And West Kerry Lea-9,Kerry
+irl,2-150573,Listowel Lea-7,Kerry
+irl,2-150574,Tralee Lea-9,Kerry
+irl,2-150575,Ennis Lea-8,Clare
+irl,2-150576,Killaloe Lea-6,Clare
+irl,2-150577,West Clare Lea-8,Clare
+irl,2-150578,Shannon Lea-6,Clare
+irl,2-150579,Conamara Lea-9,Galway
+irl,2-150580,West Mayo Lea-7,Mayo
+irl,2-150581,Castlebar Lea-8,Mayo
+irl,2-150582,Claremorris Lea-7,Mayo
+irl,2-150583,Ballina Lea-8,Mayo
+irl,2-150749,Athenry-Oranmore Lea-7,Galway
+irl,2-150750,Ballinasloe Lea-6,Galway
+irl,2-150751,Tuam Lea-9,Galway
+irl,2-150752,Loughrea 8,Galway
+irl,2-150753,Mulhuddart Lea-8,Dublin
+irl,2-150754,Balbriggan Lea-8,Dublin
+irl,2-150755,Granard Lea-6,Longford
+irl,2-150756,Longford Lea-6,Longford
+irl,2-150757,Ardee Lea-6,Louth
+irl,2-150758,Drogheda Rural Lea-4,Louth
+irl,2-150759,Dundalk South Lea-7,Louth
+irl,2-150760,Ballybay-Clones Lea-6,Monaghan
+irl,2-150761,Carrickmacross-Castleblayney Lea-6,Monaghan
+irl,2-150762,Monaghan Lea-6,Monaghan
+irl,2-150763,Mullingar — Coole Lea-7,Westmeath
+irl,2-150764,Athlone Lea-7,Westmeath
+irl,2-150765,Mullingar — Kilbeggan Lea-6,Westmeath
+irl,2-150766,Swords Lea-9,Dublin
+irl,2-150767,Howth-Malahide Lea-8,Dublin
+irl,2-150768,Beaumont — Donaghmede Lea-9,Dublin
+irl,2-150769,Clontarf Lea-6,Dublin
+irl,2-150770,North Inner City Lea-8,Dublin
+irl,2-150771,Pembroke — South Dock Lea-8,Dublin
+irl,2-150772,Blackrock Lea-6,Dublin
+irl,2-150773,Dun Laoghaire Lea-8,Dublin
+irl,2-150774,Killiney-Shankill Lea-6,Dublin
+irl,2-150775,Glencullen-Sandyford Lea-7,Dublin
+irl,2-150778,Rathfarnham Lea-6,Dublin
+irl,2-150779,Tallaght South Lea-6,Dublin
+irl,2-150780,Clondalkin Lea-8,Dublin
+irl,2-150781,Celbridge —Leixlip Lea-7,Dublin
+irl,2-150782,Lucan Lea-8,Dublin
+irl,2-150783,Ballyfermot — Drimnagh Lea-6,Dublin
+irl,2-150784,Rathgar — Rathmines Lea-6,Dublin
+irl,2-150785,Ballymun Lea-7,Dublin
+irl,2-150786,Cabra — Finglas Lea-7,Dublin
+irl,2-150787,Castleknock Lea-7,Dublin
+irl,2-150788,Tallaght Central Lea-6,Dublin
+irl,2-150789,Templeogue — Terenure Lea-6,Dublin
+irl,2-150790,Crumlin — Kimmage Lea-6,Dublin
+irl,2-150791,Sligol Lea-10,Sligo
+irl,2-150792,Bray Lea-8,Wicklow
